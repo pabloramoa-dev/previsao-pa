@@ -7,6 +7,7 @@ legenda são montados em etapas separadas do workflow.
 """
 from __future__ import annotations
 
+import re
 from datetime import date
 from typing import Any
 
@@ -89,7 +90,11 @@ def escolher(bloco: dict[str, Any], turno_noite: bool = False) -> dict[str, Any]
 
 def batida_regional(bloco: dict[str, Any], amanha: bool) -> dict[str, Any] | None:
     achada = escolher(bloco, amanha)
-    return batida(achada['fala'], 'nenhum', regional=achada['id']) if achada else None
+    if not achada:
+        return None
+    # Regra de voz da rede: o substantivo "seca" é dito com "ê" fechado.
+    voz = re.sub(r'\bseca\b', 'sêca', achada['fala'])
+    return batida(voz, 'nenhum', achada['fala'], regional=achada['id'])
 
 
 # Formatos fora do boletim útil que também falam do dia de hoje.

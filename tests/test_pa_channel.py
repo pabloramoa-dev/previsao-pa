@@ -105,3 +105,10 @@ def test_frase_regional_tambem_no_formato_contraste(canal):
     assert novo[1]['legenda'] in linha_legenda(snap,'chove_onde')
     assert incluir(novo,snap,'chove_onde')==novo      # não repete
     assert incluir(b,snap,'fim_de_semana')==b
+
+
+def test_seca_tem_e_fechado_so_na_voz(canal):
+    from src.previsao.editorial.peculiaridades import batida_regional
+    b=[batida_regional(_bloco(f'2027-08-{d:02d}',redencao=('Redenção',dict(rain_mm=0,max_c=37))),False) for d in range(1,9)]
+    alvo=[x for x in b if x['dados']['regional']=='araguaia_seca']
+    assert alvo and all('sêca' in x['fala'] and 'da seca' in x['legenda'] for x in alvo)
