@@ -10,6 +10,8 @@ Pipeline do Pará, no mesmo motor da rede (base: canal do Ceará): MET Norway + 
 | Resumo de alertas | 14h | Avisos oficiais INMET/Defesa Civil (IDAP) para municípios do PA (IBGE 15); publica só com aviso laranja/vermelho elegível |
 | Noite — Bia, amanhã comparado com hoje | 18h | Grande Belém, Baixo Amazonas, Tapajós, Xingu, Carajás, Araguaia |
 
+Os dois grupos de regiões trocam de turno a cada dia (`quadro_alternado`): a tabela vale para um dia e se inverte no seguinte. Cada dia cobre as 12 regiões, e quem vê só um dos turnos conhece todas em dois dias.
+
 **Peculiaridades regionais:** `config/peculiaridades.yaml` traz frases próprias do Pará (inverno e verão amazônico, chuva da tarde e maré em Belém, rios em Marabá, atoleiro na Transamazônica, travessia no Marajó, banzeiro em Tucuruí, seca no Araguaia). Entra no máximo uma por vídeo, e só se a época e a previsão do dia a sustentarem. O canal não coleta maré nem nível de rio: as frases orientam a consultar, nunca anunciam.
 
 **Limites conhecidos:** a malha em `assets/pa` é anterior a 2013 e não traz o contorno de Mojuí dos Campos (o município é coletado normalmente). A coordenada de Pau d'Arco foi corrigida, porque o cadastro de origem apontava para outro lugar do estado.
