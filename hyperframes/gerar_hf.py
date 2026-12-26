@@ -317,6 +317,14 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
         from destaques_se import narrate
         batidas = narrate(batidas)
 
+    # Peculiaridade do Pará também nos formatos que não passam pelo boletim útil.
+    if not demo and not _BOLETIM['ativo']:
+        try:
+            from src.previsao.editorial.peculiaridades import incluir
+            batidas = incluir(batidas, snapshot, formato)
+        except Exception as erro:
+            print(f'[peculiaridades] sem frase regional ({erro!r})')
+
     # Todo vídeo termina com a mesma fala (fala_final.py). Alerta em partes
     # já vem encerrado pelo próprio roteiro.
     from fala_final import encerrar

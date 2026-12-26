@@ -90,3 +90,29 @@ def escolher(bloco: dict[str, Any], turno_noite: bool = False) -> dict[str, Any]
 def batida_regional(bloco: dict[str, Any], amanha: bool) -> dict[str, Any] | None:
     achada = escolher(bloco, amanha)
     return batida(achada['fala'], 'nenhum', regional=achada['id']) if achada else None
+
+
+# Formatos fora do boletim útil que também falam do dia de hoje.
+FORMATOS_DE_HOJE = {'chove_onde'}
+
+
+def _de_hoje(snapshot: dict[str, Any], formato: str | None) -> dict[str, Any] | None:
+    if formato not in FORMATOS_DE_HOJE:
+        return None
+    return batida_regional((snapshot.get('forecast') or {}).get('today') or {}, False)
+
+
+def incluir(batidas: list[dict[str, Any]], snapshot: dict[str, Any], formato: str) -> list[dict[str, Any]]:
+    """Acrescenta a frase regional antes do quadro, nos formatos sem boletim útil."""
+    if any((b.get('dados') or {}).get('regional') for b in batidas):
+        return batidas
+    nova = _de_hoje(snapshot, formato)
+    if not nova:
+        return batidas
+    i = next((k for k, b in enumerate(batidas) if k and b.get('tipo') in ('resumo', 'cta')), len(batidas))
+    return batidas[:i] + [nova] + batidas[i:]
+
+
+def linha_legenda(snapshot: dict[str, Any], formato: str | None) -> str:
+    achada = _de_hoje(snapshot, formato)
+    return '🌎 ' + achada['legenda'] if achada else ''

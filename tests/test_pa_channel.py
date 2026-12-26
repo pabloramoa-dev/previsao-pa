@@ -93,3 +93,15 @@ def test_chuva_da_tarde_exige_pico_a_tarde(canal):
     regra=next(r for r in carregar() if r['id']=='tarde_belem')
     def belem(h): return [dict(id='belem',name='Belém',rain_mm=9,hourly=[{'time':f'2027-07-01T{h:02d}:00','precipitation':6}])]
     assert _cidade(regra,belem(15)) and not _cidade(regra,belem(3))
+
+
+def test_frase_regional_tambem_no_formato_contraste(canal):
+    """O piloto de 26/12/2026 saiu em chove_onde, sem a frase do Pará."""
+    from src.previsao.editorial.peculiaridades import incluir,linha_legenda
+    snap={'forecast':{'today':_bloco('2027-02-10',maraba=('Marabá',dict(rain_mm=30,max_c=30)))}}
+    b=[dict(tipo='nenhum',fala='a'),dict(tipo='resumo',fala='b',dados={}),dict(tipo='cta',fala='c')]
+    novo=incluir(b,snap,'chove_onde')
+    assert [x['tipo'] for x in novo]==['nenhum','nenhum','resumo','cta']
+    assert novo[1]['legenda'] in linha_legenda(snap,'chove_onde')
+    assert incluir(novo,snap,'chove_onde')==novo      # não repete
+    assert incluir(b,snap,'fim_de_semana')==b

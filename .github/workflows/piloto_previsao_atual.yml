@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/piloto_previsao_atual.yml']
+    paths: ['.github/workflows/piloto_previsao_atual.yml', 'src/previsao/editorial/peculiaridades.py']
 permissions:
   contents: read
 jobs:

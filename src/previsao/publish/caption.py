@@ -340,6 +340,11 @@ def _build_caption_original(snapshot: dict, item: dict | None = None) -> str:
     if not linhas:
         return _legenda_antiga(snapshot)
 
+    from ..editorial.peculiaridades import linha_legenda
+    regional = linha_legenda(snapshot, formato)
+    if regional:
+        linhas = linhas + ['', regional]
+
     partes = [abertura(formato),
               '',
               '\n'.join(linhas),
