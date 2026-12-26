@@ -1,0 +1,2543 @@
+meta:
+  version: 1
+  region: estado_pa
+  timezone: America/Belem
+  source_note: 'Municípios: IBGE; Regiões de Integração: Decreto Estadual 1.066/2008,
+    alterado pelo Decreto 2.129/2022 (Oeiras do Pará no Marajó); coordenadas das sedes:
+    kelvins/municipios-brasileiros (MIT).'
+municipalities:
+  belem:
+    name: Belém
+    uf: PA
+  ananindeua:
+    name: Ananindeua
+    uf: PA
+  benevides:
+    name: Benevides
+    uf: PA
+  marituba:
+    name: Marituba
+    uf: PA
+  santa_barbara_do_para:
+    name: Santa Bárbara do Pará
+    uf: PA
+  breves:
+    name: Breves
+    uf: PA
+  afua:
+    name: Afuá
+    uf: PA
+  anajas:
+    name: Anajás
+    uf: PA
+  bagre:
+    name: Bagre
+    uf: PA
+  cachoeira_do_arari:
+    name: Cachoeira do Arari
+    uf: PA
+  chaves:
+    name: Chaves
+    uf: PA
+  curralinho:
+    name: Curralinho
+    uf: PA
+  gurupa:
+    name: Gurupá
+    uf: PA
+  melgaco:
+    name: Melgaço
+    uf: PA
+  muana:
+    name: Muaná
+    uf: PA
+  oeiras_do_para:
+    name: Oeiras do Pará
+    uf: PA
+  ponta_de_pedras:
+    name: Ponta de Pedras
+    uf: PA
+  portel:
+    name: Portel
+    uf: PA
+  salvaterra:
+    name: Salvaterra
+    uf: PA
+  santa_cruz_do_arari:
+    name: Santa Cruz do Arari
+    uf: PA
+  sao_sebastiao_da_boa_vista:
+    name: São Sebastião da Boa Vista
+    uf: PA
+  soure:
+    name: Soure
+    uf: PA
+  castanhal:
+    name: Castanhal
+    uf: PA
+  colares:
+    name: Colares
+    uf: PA
+  curuca:
+    name: Curuçá
+    uf: PA
+  igarape_acu:
+    name: Igarapé-Açu
+    uf: PA
+  inhangapi:
+    name: Inhangapi
+    uf: PA
+  magalhaes_barata:
+    name: Magalhães Barata
+    uf: PA
+  maracana:
+    name: Maracanã
+    uf: PA
+  marapanim:
+    name: Marapanim
+    uf: PA
+  santa_izabel_do_para:
+    name: Santa Izabel do Pará
+    uf: PA
+  santa_maria_do_para:
+    name: Santa Maria do Pará
+    uf: PA
+  santo_antonio_do_taua:
+    name: Santo Antônio do Tauá
+    uf: PA
+  sao_caetano_de_odivelas:
+    name: São Caetano de Odivelas
+    uf: PA
+  sao_domingos_do_capim:
+    name: São Domingos do Capim
+    uf: PA
+  sao_francisco_do_para:
+    name: São Francisco do Pará
+    uf: PA
+  sao_joao_da_ponta:
+    name: São João da Ponta
+    uf: PA
+  sao_miguel_do_guama:
+    name: São Miguel do Guamá
+    uf: PA
+  terra_alta:
+    name: Terra Alta
+    uf: PA
+  vigia:
+    name: Vigia
+    uf: PA
+  braganca:
+    name: Bragança
+    uf: PA
+  augusto_correa:
+    name: Augusto Corrêa
+    uf: PA
+  bonito:
+    name: Bonito
+    uf: PA
+  cachoeira_do_piria:
+    name: Cachoeira do Piriá
+    uf: PA
+  capanema:
+    name: Capanema
+    uf: PA
+  nova_timboteua:
+    name: Nova Timboteua
+    uf: PA
+  peixe_boi:
+    name: Peixe-Boi
+    uf: PA
+  primavera:
+    name: Primavera
+    uf: PA
+  quatipuru:
+    name: Quatipuru
+    uf: PA
+  salinopolis:
+    name: Salinópolis
+    uf: PA
+  santa_luzia_do_para:
+    name: Santa Luzia do Pará
+    uf: PA
+  santarem_novo:
+    name: Santarém Novo
+    uf: PA
+  sao_joao_de_pirabas:
+    name: São João de Pirabas
+    uf: PA
+  tracuateua:
+    name: Tracuateua
+    uf: PA
+  viseu:
+    name: Viseu
+    uf: PA
+  paragominas:
+    name: Paragominas
+    uf: PA
+  abel_figueiredo:
+    name: Abel Figueiredo
+    uf: PA
+  aurora_do_para:
+    name: Aurora do Pará
+    uf: PA
+  bujaru:
+    name: Bujaru
+    uf: PA
+  capitao_poco:
+    name: Capitão Poço
+    uf: PA
+  concordia_do_para:
+    name: Concórdia do Pará
+    uf: PA
+  dom_eliseu:
+    name: Dom Eliseu
+    uf: PA
+  garrafao_do_norte:
+    name: Garrafão do Norte
+    uf: PA
+  ipixuna_do_para:
+    name: Ipixuna do Pará
+    uf: PA
+  irituia:
+    name: Irituia
+    uf: PA
+  mae_do_rio:
+    name: Mãe do Rio
+    uf: PA
+  nova_esperanca_do_piria:
+    name: Nova Esperança do Piriá
+    uf: PA
+  ourem:
+    name: Ourém
+    uf: PA
+  rondon_do_para:
+    name: Rondon do Pará
+    uf: PA
+  tome_acu:
+    name: Tomé-Açu
+    uf: PA
+  ulianopolis:
+    name: Ulianópolis
+    uf: PA
+  abaetetuba:
+    name: Abaetetuba
+    uf: PA
+  acara:
+    name: Acará
+    uf: PA
+  baiao:
+    name: Baião
+    uf: PA
+  barcarena:
+    name: Barcarena
+    uf: PA
+  cameta:
+    name: Cametá
+    uf: PA
+  igarape_miri:
+    name: Igarapé-Miri
+    uf: PA
+  limoeiro_do_ajuru:
+    name: Limoeiro do Ajuru
+    uf: PA
+  mocajuba:
+    name: Mocajuba
+    uf: PA
+  moju:
+    name: Moju
+    uf: PA
+  tailandia:
+    name: Tailândia
+    uf: PA
+  tucurui:
+    name: Tucuruí
+    uf: PA
+  breu_branco:
+    name: Breu Branco
+    uf: PA
+  goianesia_do_para:
+    name: Goianésia do Pará
+    uf: PA
+  itupiranga:
+    name: Itupiranga
+    uf: PA
+  jacunda:
+    name: Jacundá
+    uf: PA
+  nova_ipixuna:
+    name: Nova Ipixuna
+    uf: PA
+  novo_repartimento:
+    name: Novo Repartimento
+    uf: PA
+  santarem:
+    name: Santarém
+    uf: PA
+  alenquer:
+    name: Alenquer
+    uf: PA
+  almeirim:
+    name: Almeirim
+    uf: PA
+  belterra:
+    name: Belterra
+    uf: PA
+  curua:
+    name: Curuá
+    uf: PA
+  faro:
+    name: Faro
+    uf: PA
+  juruti:
+    name: Juruti
+    uf: PA
+  mojui_dos_campos:
+    name: Mojuí dos Campos
+    uf: PA
+  monte_alegre:
+    name: Monte Alegre
+    uf: PA
+  obidos:
+    name: Óbidos
+    uf: PA
+  oriximina:
+    name: Oriximiná
+    uf: PA
+  prainha:
+    name: Prainha
+    uf: PA
+  terra_santa:
+    name: Terra Santa
+    uf: PA
+  itaituba:
+    name: Itaituba
+    uf: PA
+  aveiro:
+    name: Aveiro
+    uf: PA
+  jacareacanga:
+    name: Jacareacanga
+    uf: PA
+  novo_progresso:
+    name: Novo Progresso
+    uf: PA
+  ruropolis:
+    name: Rurópolis
+    uf: PA
+  trairao:
+    name: Trairão
+    uf: PA
+  altamira:
+    name: Altamira
+    uf: PA
+  anapu:
+    name: Anapu
+    uf: PA
+  brasil_novo:
+    name: Brasil Novo
+    uf: PA
+  medicilandia:
+    name: Medicilândia
+    uf: PA
+  pacaja:
+    name: Pacajá
+    uf: PA
+  placas:
+    name: Placas
+    uf: PA
+  porto_de_moz:
+    name: Porto de Moz
+    uf: PA
+  senador_jose_porfirio:
+    name: Senador José Porfírio
+    uf: PA
+  uruara:
+    name: Uruará
+    uf: PA
+  vitoria_do_xingu:
+    name: Vitória do Xingu
+    uf: PA
+  maraba:
+    name: Marabá
+    uf: PA
+  bom_jesus_do_tocantins:
+    name: Bom Jesus do Tocantins
+    uf: PA
+  brejo_grande_do_araguaia:
+    name: Brejo Grande do Araguaia
+    uf: PA
+  canaa_dos_carajas:
+    name: Canaã dos Carajás
+    uf: PA
+  curionopolis:
+    name: Curionópolis
+    uf: PA
+  eldorado_do_carajas:
+    name: Eldorado do Carajás
+    uf: PA
+  palestina_do_para:
+    name: Palestina do Pará
+    uf: PA
+  parauapebas:
+    name: Parauapebas
+    uf: PA
+  picarra:
+    name: Piçarra
+    uf: PA
+  sao_domingos_do_araguaia:
+    name: São Domingos do Araguaia
+    uf: PA
+  sao_geraldo_do_araguaia:
+    name: São Geraldo do Araguaia
+    uf: PA
+  sao_joao_do_araguaia:
+    name: São João do Araguaia
+    uf: PA
+  redencao:
+    name: Redenção
+    uf: PA
+  agua_azul_do_norte:
+    name: Água Azul do Norte
+    uf: PA
+  bannach:
+    name: Bannach
+    uf: PA
+  conceicao_do_araguaia:
+    name: Conceição do Araguaia
+    uf: PA
+  cumaru_do_norte:
+    name: Cumaru do Norte
+    uf: PA
+  floresta_do_araguaia:
+    name: Floresta do Araguaia
+    uf: PA
+  ourilandia_do_norte:
+    name: Ourilândia do Norte
+    uf: PA
+  pau_d_arco:
+    name: Pau d'Arco
+    uf: PA
+  rio_maria:
+    name: Rio Maria
+    uf: PA
+  santa_maria_das_barreiras:
+    name: Santa Maria das Barreiras
+    uf: PA
+  santana_do_araguaia:
+    name: Santana do Araguaia
+    uf: PA
+  sao_felix_do_xingu:
+    name: São Félix do Xingu
+    uf: PA
+  sapucaia:
+    name: Sapucaia
+    uf: PA
+  tucuma:
+    name: Tucumã
+    uf: PA
+  xinguara:
+    name: Xinguara
+    uf: PA
+zones:
+  z_grande_belem:
+    name: Grande Belém
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_marajo:
+    name: Marajó
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_guama:
+    name: Guamá
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_rio_caete:
+    name: Rio Caeté
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_rio_capim:
+    name: Rio Capim
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_baixo_tocantins:
+    name: Baixo Tocantins
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_lago_de_tucurui:
+    name: Lago de Tucuruí
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_baixo_amazonas:
+    name: Baixo Amazonas
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_tapajos:
+    name: Tapajós
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_xingu:
+    name: Xingu
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_carajas:
+    name: Carajás
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_araguaia:
+    name: Araguaia
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+locations:
+- id: belem
+  name: Belém
+  zone: z_grande_belem
+  municipality: belem
+  type: city
+  latitude: -1.4554
+  longitude: -48.4898
+  aliases:
+  - Belém
+  - belem
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1501402
+  regiao_planejamento: Guajará
+- id: ananindeua
+  name: Ananindeua
+  zone: z_grande_belem
+  municipality: ananindeua
+  type: city
+  latitude: -1.36391
+  longitude: -48.3743
+  aliases:
+  - Ananindeua
+  - ananindeua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500800
+  regiao_planejamento: Guajará
+- id: benevides
+  name: Benevides
+  zone: z_grande_belem
+  municipality: benevides
+  type: city
+  latitude: -1.36183
+  longitude: -48.2434
+  aliases:
+  - Benevides
+  - benevides
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501501
+  regiao_planejamento: Guajará
+- id: marituba
+  name: Marituba
+  zone: z_grande_belem
+  municipality: marituba
+  type: city
+  latitude: -1.36002
+  longitude: -48.3421
+  aliases:
+  - Marituba
+  - marituba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504422
+  regiao_planejamento: Guajará
+- id: santa_barbara_do_para
+  name: Santa Bárbara do Pará
+  zone: z_grande_belem
+  municipality: santa_barbara_do_para
+  type: city
+  latitude: -1.19219
+  longitude: -48.238
+  aliases:
+  - Santa Bárbara do Pará
+  - santa barbara do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506351
+  regiao_planejamento: Guajará
+- id: breves
+  name: Breves
+  zone: z_marajo
+  municipality: breves
+  type: city
+  latitude: -1.68036
+  longitude: -50.4791
+  aliases:
+  - Breves
+  - breves
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1501808
+  regiao_planejamento: Marajó
+- id: afua
+  name: Afuá
+  zone: z_marajo
+  municipality: afua
+  type: city
+  latitude: -0.154874
+  longitude: -50.3861
+  aliases:
+  - Afuá
+  - afua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500305
+  regiao_planejamento: Marajó
+- id: anajas
+  name: Anajás
+  zone: z_marajo
+  municipality: anajas
+  type: city
+  latitude: -0.996811
+  longitude: -49.9354
+  aliases:
+  - Anajás
+  - anajas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500701
+  regiao_planejamento: Marajó
+- id: bagre
+  name: Bagre
+  zone: z_marajo
+  municipality: bagre
+  type: city
+  latitude: -1.90057
+  longitude: -50.1987
+  aliases:
+  - Bagre
+  - bagre
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501105
+  regiao_planejamento: Marajó
+- id: cachoeira_do_arari
+  name: Cachoeira do Arari
+  zone: z_marajo
+  municipality: cachoeira_do_arari
+  type: city
+  latitude: -1.01226
+  longitude: -48.9503
+  aliases:
+  - Cachoeira do Arari
+  - cachoeira do arari
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502004
+  regiao_planejamento: Marajó
+- id: chaves
+  name: Chaves
+  zone: z_marajo
+  municipality: chaves
+  type: city
+  latitude: -0.164154
+  longitude: -49.987
+  aliases:
+  - Chaves
+  - chaves
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502509
+  regiao_planejamento: Marajó
+- id: curralinho
+  name: Curralinho
+  zone: z_marajo
+  municipality: curralinho
+  type: city
+  latitude: -1.81179
+  longitude: -49.7952
+  aliases:
+  - Curralinho
+  - curralinho
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502806
+  regiao_planejamento: Marajó
+- id: gurupa
+  name: Gurupá
+  zone: z_marajo
+  municipality: gurupa
+  type: city
+  latitude: -1.41412
+  longitude: -51.6338
+  aliases:
+  - Gurupá
+  - gurupa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503101
+  regiao_planejamento: Marajó
+- id: melgaco
+  name: Melgaço
+  zone: z_marajo
+  municipality: melgaco
+  type: city
+  latitude: -1.8032
+  longitude: -50.7149
+  aliases:
+  - Melgaço
+  - melgaco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504505
+  regiao_planejamento: Marajó
+- id: muana
+  name: Muaná
+  zone: z_marajo
+  municipality: muana
+  type: city
+  latitude: -1.53936
+  longitude: -49.2224
+  aliases:
+  - Muaná
+  - muana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504901
+  regiao_planejamento: Marajó
+- id: oeiras_do_para
+  name: Oeiras do Pará
+  zone: z_marajo
+  municipality: oeiras_do_para
+  type: city
+  latitude: -2.00358
+  longitude: -49.8628
+  aliases:
+  - Oeiras do Pará
+  - oeiras do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505205
+  regiao_planejamento: Marajó
+- id: ponta_de_pedras
+  name: Ponta de Pedras
+  zone: z_marajo
+  municipality: ponta_de_pedras
+  type: city
+  latitude: -1.39587
+  longitude: -48.8661
+  aliases:
+  - Ponta de Pedras
+  - ponta de pedras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505700
+  regiao_planejamento: Marajó
+- id: portel
+  name: Portel
+  zone: z_marajo
+  municipality: portel
+  type: city
+  latitude: -1.93639
+  longitude: -50.8194
+  aliases:
+  - Portel
+  - portel
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505809
+  regiao_planejamento: Marajó
+- id: salvaterra
+  name: Salvaterra
+  zone: z_marajo
+  municipality: salvaterra
+  type: city
+  latitude: -0.758444
+  longitude: -48.5139
+  aliases:
+  - Salvaterra
+  - salvaterra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506302
+  regiao_planejamento: Marajó
+- id: santa_cruz_do_arari
+  name: Santa Cruz do Arari
+  zone: z_marajo
+  municipality: santa_cruz_do_arari
+  type: city
+  latitude: -0.661019
+  longitude: -49.1771
+  aliases:
+  - Santa Cruz do Arari
+  - santa cruz do arari
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506401
+  regiao_planejamento: Marajó
+- id: sao_sebastiao_da_boa_vista
+  name: São Sebastião da Boa Vista
+  zone: z_marajo
+  municipality: sao_sebastiao_da_boa_vista
+  type: city
+  latitude: -1.71597
+  longitude: -49.5249
+  aliases:
+  - São Sebastião da Boa Vista
+  - sao sebastiao da boa vista
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507706
+  regiao_planejamento: Marajó
+- id: soure
+  name: Soure
+  zone: z_marajo
+  municipality: soure
+  type: city
+  latitude: -0.73032
+  longitude: -48.5015
+  aliases:
+  - Soure
+  - soure
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507904
+  regiao_planejamento: Marajó
+- id: castanhal
+  name: Castanhal
+  zone: z_guama
+  municipality: castanhal
+  type: city
+  latitude: -1.29797
+  longitude: -47.9167
+  aliases:
+  - Castanhal
+  - castanhal
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1502400
+  regiao_planejamento: Guamá
+- id: colares
+  name: Colares
+  zone: z_guama
+  municipality: colares
+  type: city
+  latitude: -0.936423
+  longitude: -48.2803
+  aliases:
+  - Colares
+  - colares
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502608
+  regiao_planejamento: Guamá
+- id: curuca
+  name: Curuçá
+  zone: z_guama
+  municipality: curuca
+  type: city
+  latitude: -0.733214
+  longitude: -47.8515
+  aliases:
+  - Curuçá
+  - curuca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502905
+  regiao_planejamento: Guamá
+- id: igarape_acu
+  name: Igarapé-Açu
+  zone: z_guama
+  municipality: igarape_acu
+  type: city
+  latitude: -1.12539
+  longitude: -47.626
+  aliases:
+  - Igarapé-Açu
+  - igarape-acu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503200
+  regiao_planejamento: Guamá
+- id: inhangapi
+  name: Inhangapi
+  zone: z_guama
+  municipality: inhangapi
+  type: city
+  latitude: -1.4349
+  longitude: -47.9114
+  aliases:
+  - Inhangapi
+  - inhangapi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503408
+  regiao_planejamento: Guamá
+- id: magalhaes_barata
+  name: Magalhães Barata
+  zone: z_guama
+  municipality: magalhaes_barata
+  type: city
+  latitude: -0.803391
+  longitude: -47.6014
+  aliases:
+  - Magalhães Barata
+  - magalhaes barata
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504109
+  regiao_planejamento: Guamá
+- id: maracana
+  name: Maracanã
+  zone: z_guama
+  municipality: maracana
+  type: city
+  latitude: -0.778899
+  longitude: -47.452
+  aliases:
+  - Maracanã
+  - maracana
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504307
+  regiao_planejamento: Guamá
+- id: marapanim
+  name: Marapanim
+  zone: z_guama
+  municipality: marapanim
+  type: city
+  latitude: -0.714702
+  longitude: -47.7034
+  aliases:
+  - Marapanim
+  - marapanim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504406
+  regiao_planejamento: Guamá
+- id: santa_izabel_do_para
+  name: Santa Izabel do Pará
+  zone: z_guama
+  municipality: santa_izabel_do_para
+  type: city
+  latitude: -1.29686
+  longitude: -48.1606
+  aliases:
+  - Santa Izabel do Pará
+  - santa izabel do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506500
+  regiao_planejamento: Guamá
+- id: santa_maria_do_para
+  name: Santa Maria do Pará
+  zone: z_guama
+  municipality: santa_maria_do_para
+  type: city
+  latitude: -1.35392
+  longitude: -47.5712
+  aliases:
+  - Santa Maria do Pará
+  - santa maria do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506609
+  regiao_planejamento: Guamá
+- id: santo_antonio_do_taua
+  name: Santo Antônio do Tauá
+  zone: z_guama
+  municipality: santo_antonio_do_taua
+  type: city
+  latitude: -1.1522
+  longitude: -48.1314
+  aliases:
+  - Santo Antônio do Tauá
+  - santo antonio do taua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507003
+  regiao_planejamento: Guamá
+- id: sao_caetano_de_odivelas
+  name: São Caetano de Odivelas
+  zone: z_guama
+  municipality: sao_caetano_de_odivelas
+  type: city
+  latitude: -0.747293
+  longitude: -48.0246
+  aliases:
+  - São Caetano de Odivelas
+  - sao caetano de odivelas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507102
+  regiao_planejamento: Guamá
+- id: sao_domingos_do_capim
+  name: São Domingos do Capim
+  zone: z_guama
+  municipality: sao_domingos_do_capim
+  type: city
+  latitude: -1.68768
+  longitude: -47.7665
+  aliases:
+  - São Domingos do Capim
+  - sao domingos do capim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507201
+  regiao_planejamento: Guamá
+- id: sao_francisco_do_para
+  name: São Francisco do Pará
+  zone: z_guama
+  municipality: sao_francisco_do_para
+  type: city
+  latitude: -1.16963
+  longitude: -47.7917
+  aliases:
+  - São Francisco do Pará
+  - sao francisco do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507409
+  regiao_planejamento: Guamá
+- id: sao_joao_da_ponta
+  name: São João da Ponta
+  zone: z_guama
+  municipality: sao_joao_da_ponta
+  type: city
+  latitude: -0.857885
+  longitude: -47.918
+  aliases:
+  - São João da Ponta
+  - sao joao da ponta
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507466
+  regiao_planejamento: Guamá
+- id: sao_miguel_do_guama
+  name: São Miguel do Guamá
+  zone: z_guama
+  municipality: sao_miguel_do_guama
+  type: city
+  latitude: -1.61307
+  longitude: -47.4784
+  aliases:
+  - São Miguel do Guamá
+  - sao miguel do guama
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507607
+  regiao_planejamento: Guamá
+- id: terra_alta
+  name: Terra Alta
+  zone: z_guama
+  municipality: terra_alta
+  type: city
+  latitude: -1.02963
+  longitude: -47.9004
+  aliases:
+  - Terra Alta
+  - terra alta
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507961
+  regiao_planejamento: Guamá
+- id: vigia
+  name: Vigia
+  zone: z_guama
+  municipality: vigia
+  type: city
+  latitude: -0.861194
+  longitude: -48.1386
+  aliases:
+  - Vigia
+  - vigia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508209
+  regiao_planejamento: Guamá
+- id: braganca
+  name: Bragança
+  zone: z_rio_caete
+  municipality: braganca
+  type: city
+  latitude: -1.06126
+  longitude: -46.7826
+  aliases:
+  - Bragança
+  - braganca
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1501709
+  regiao_planejamento: Rio Caeté
+- id: augusto_correa
+  name: Augusto Corrêa
+  zone: z_rio_caete
+  municipality: augusto_correa
+  type: city
+  latitude: -1.05109
+  longitude: -46.6147
+  aliases:
+  - Augusto Corrêa
+  - augusto correa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500909
+  regiao_planejamento: Rio Caeté
+- id: bonito
+  name: Bonito
+  zone: z_rio_caete
+  municipality: bonito
+  type: city
+  latitude: -1.36745
+  longitude: -47.3066
+  aliases:
+  - Bonito
+  - bonito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501600
+  regiao_planejamento: Rio Caeté
+- id: cachoeira_do_piria
+  name: Cachoeira do Piriá
+  zone: z_rio_caete
+  municipality: cachoeira_do_piria
+  type: city
+  latitude: -1.75974
+  longitude: -46.5459
+  aliases:
+  - Cachoeira do Piriá
+  - cachoeira do piria
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501956
+  regiao_planejamento: Rio Caeté
+- id: capanema
+  name: Capanema
+  zone: z_rio_caete
+  municipality: capanema
+  type: city
+  latitude: -1.20529
+  longitude: -47.1778
+  aliases:
+  - Capanema
+  - capanema
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502202
+  regiao_planejamento: Rio Caeté
+- id: nova_timboteua
+  name: Nova Timboteua
+  zone: z_rio_caete
+  municipality: nova_timboteua
+  type: city
+  latitude: -1.20874
+  longitude: -47.3921
+  aliases:
+  - Nova Timboteua
+  - nova timboteua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505007
+  regiao_planejamento: Rio Caeté
+- id: peixe_boi
+  name: Peixe-Boi
+  zone: z_rio_caete
+  municipality: peixe_boi
+  type: city
+  latitude: -1.19382
+  longitude: -47.324
+  aliases:
+  - Peixe-Boi
+  - peixe-boi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505601
+  regiao_planejamento: Rio Caeté
+- id: primavera
+  name: Primavera
+  zone: z_rio_caete
+  municipality: primavera
+  type: city
+  latitude: -0.945439
+  longitude: -47.1253
+  aliases:
+  - Primavera
+  - primavera
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506104
+  regiao_planejamento: Rio Caeté
+- id: quatipuru
+  name: Quatipuru
+  zone: z_rio_caete
+  municipality: quatipuru
+  type: city
+  latitude: -0.899604
+  longitude: -47.0134
+  aliases:
+  - Quatipuru
+  - quatipuru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506112
+  regiao_planejamento: Rio Caeté
+- id: salinopolis
+  name: Salinópolis
+  zone: z_rio_caete
+  municipality: salinopolis
+  type: city
+  latitude: -0.630815
+  longitude: -47.3465
+  aliases:
+  - Salinópolis
+  - salinopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506203
+  regiao_planejamento: Rio Caeté
+- id: santa_luzia_do_para
+  name: Santa Luzia do Pará
+  zone: z_rio_caete
+  municipality: santa_luzia_do_para
+  type: city
+  latitude: -1.52147
+  longitude: -46.9008
+  aliases:
+  - Santa Luzia do Pará
+  - santa luzia do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506559
+  regiao_planejamento: Rio Caeté
+- id: santarem_novo
+  name: Santarém Novo
+  zone: z_rio_caete
+  municipality: santarem_novo
+  type: city
+  latitude: -0.93097
+  longitude: -47.3855
+  aliases:
+  - Santarém Novo
+  - santarem novo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506906
+  regiao_planejamento: Rio Caeté
+- id: sao_joao_de_pirabas
+  name: São João de Pirabas
+  zone: z_rio_caete
+  municipality: sao_joao_de_pirabas
+  type: city
+  latitude: -0.780222
+  longitude: -47.181
+  aliases:
+  - São João de Pirabas
+  - sao joao de pirabas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507474
+  regiao_planejamento: Rio Caeté
+- id: tracuateua
+  name: Tracuateua
+  zone: z_rio_caete
+  municipality: tracuateua
+  type: city
+  latitude: -1.07653
+  longitude: -46.9031
+  aliases:
+  - Tracuateua
+  - tracuateua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508035
+  regiao_planejamento: Rio Caeté
+- id: viseu
+  name: Viseu
+  zone: z_rio_caete
+  municipality: viseu
+  type: city
+  latitude: -1.19124
+  longitude: -46.1399
+  aliases:
+  - Viseu
+  - viseu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508308
+  regiao_planejamento: Rio Caeté
+- id: paragominas
+  name: Paragominas
+  zone: z_rio_capim
+  municipality: paragominas
+  type: city
+  latitude: -3.00212
+  longitude: -47.3527
+  aliases:
+  - Paragominas
+  - paragominas
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1505502
+  regiao_planejamento: Rio Capim
+- id: abel_figueiredo
+  name: Abel Figueiredo
+  zone: z_rio_capim
+  municipality: abel_figueiredo
+  type: city
+  latitude: -4.95333
+  longitude: -48.3933
+  aliases:
+  - Abel Figueiredo
+  - abel figueiredo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500131
+  regiao_planejamento: Rio Capim
+- id: aurora_do_para
+  name: Aurora do Pará
+  zone: z_rio_capim
+  municipality: aurora_do_para
+  type: city
+  latitude: -2.14898
+  longitude: -47.5677
+  aliases:
+  - Aurora do Pará
+  - aurora do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500958
+  regiao_planejamento: Rio Capim
+- id: bujaru
+  name: Bujaru
+  zone: z_rio_capim
+  municipality: bujaru
+  type: city
+  latitude: -1.51762
+  longitude: -48.0381
+  aliases:
+  - Bujaru
+  - bujaru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501907
+  regiao_planejamento: Rio Capim
+- id: capitao_poco
+  name: Capitão Poço
+  zone: z_rio_capim
+  municipality: capitao_poco
+  type: city
+  latitude: -1.74785
+  longitude: -47.0629
+  aliases:
+  - Capitão Poço
+  - capitao poco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502301
+  regiao_planejamento: Rio Capim
+- id: concordia_do_para
+  name: Concórdia do Pará
+  zone: z_rio_capim
+  municipality: concordia_do_para
+  type: city
+  latitude: -1.99238
+  longitude: -47.9422
+  aliases:
+  - Concórdia do Pará
+  - concordia do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502756
+  regiao_planejamento: Rio Capim
+- id: dom_eliseu
+  name: Dom Eliseu
+  zone: z_rio_capim
+  municipality: dom_eliseu
+  type: city
+  latitude: -4.19944
+  longitude: -47.8245
+  aliases:
+  - Dom Eliseu
+  - dom eliseu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502939
+  regiao_planejamento: Rio Capim
+- id: garrafao_do_norte
+  name: Garrafão do Norte
+  zone: z_rio_capim
+  municipality: garrafao_do_norte
+  type: city
+  latitude: -1.92986
+  longitude: -47.0505
+  aliases:
+  - Garrafão do Norte
+  - garrafao do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503077
+  regiao_planejamento: Rio Capim
+- id: ipixuna_do_para
+  name: Ipixuna do Pará
+  zone: z_rio_capim
+  municipality: ipixuna_do_para
+  type: city
+  latitude: -2.55992
+  longitude: -47.5059
+  aliases:
+  - Ipixuna do Pará
+  - ipixuna do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503457
+  regiao_planejamento: Rio Capim
+- id: irituia
+  name: Irituia
+  zone: z_rio_capim
+  municipality: irituia
+  type: city
+  latitude: -1.76984
+  longitude: -47.446
+  aliases:
+  - Irituia
+  - irituia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503507
+  regiao_planejamento: Rio Capim
+- id: mae_do_rio
+  name: Mãe do Rio
+  zone: z_rio_capim
+  municipality: mae_do_rio
+  type: city
+  latitude: -2.05683
+  longitude: -47.5601
+  aliases:
+  - Mãe do Rio
+  - mae do rio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504059
+  regiao_planejamento: Rio Capim
+- id: nova_esperanca_do_piria
+  name: Nova Esperança do Piriá
+  zone: z_rio_capim
+  municipality: nova_esperanca_do_piria
+  type: city
+  latitude: -2.26693
+  longitude: -46.9731
+  aliases:
+  - Nova Esperança do Piriá
+  - nova esperanca do piria
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504950
+  regiao_planejamento: Rio Capim
+- id: ourem
+  name: Ourém
+  zone: z_rio_capim
+  municipality: ourem
+  type: city
+  latitude: -1.54168
+  longitude: -47.1126
+  aliases:
+  - Ourém
+  - ourem
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505403
+  regiao_planejamento: Rio Capim
+- id: rondon_do_para
+  name: Rondon do Pará
+  zone: z_rio_capim
+  municipality: rondon_do_para
+  type: city
+  latitude: -4.77793
+  longitude: -48.067
+  aliases:
+  - Rondon do Pará
+  - rondon do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506187
+  regiao_planejamento: Rio Capim
+- id: tome_acu
+  name: Tomé-Açu
+  zone: z_rio_capim
+  municipality: tome_acu
+  type: city
+  latitude: -2.41302
+  longitude: -48.1415
+  aliases:
+  - Tomé-Açu
+  - tome-acu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508001
+  regiao_planejamento: Rio Capim
+- id: ulianopolis
+  name: Ulianópolis
+  zone: z_rio_capim
+  municipality: ulianopolis
+  type: city
+  latitude: -3.75007
+  longitude: -47.4892
+  aliases:
+  - Ulianópolis
+  - ulianopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508126
+  regiao_planejamento: Rio Capim
+- id: abaetetuba
+  name: Abaetetuba
+  zone: z_baixo_tocantins
+  municipality: abaetetuba
+  type: city
+  latitude: -1.72183
+  longitude: -48.8788
+  aliases:
+  - Abaetetuba
+  - abaetetuba
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1500107
+  regiao_planejamento: Tocantins
+- id: acara
+  name: Acará
+  zone: z_baixo_tocantins
+  municipality: acara
+  type: city
+  latitude: -1.95383
+  longitude: -48.1985
+  aliases:
+  - Acará
+  - acara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500206
+  regiao_planejamento: Tocantins
+- id: baiao
+  name: Baião
+  zone: z_baixo_tocantins
+  municipality: baiao
+  type: city
+  latitude: -2.79021
+  longitude: -49.6694
+  aliases:
+  - Baião
+  - baiao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501204
+  regiao_planejamento: Tocantins
+- id: barcarena
+  name: Barcarena
+  zone: z_baixo_tocantins
+  municipality: barcarena
+  type: city
+  latitude: -1.51187
+  longitude: -48.6195
+  aliases:
+  - Barcarena
+  - barcarena
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501303
+  regiao_planejamento: Tocantins
+- id: cameta
+  name: Cametá
+  zone: z_baixo_tocantins
+  municipality: cameta
+  type: city
+  latitude: -2.24295
+  longitude: -49.4979
+  aliases:
+  - Cametá
+  - cameta
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502103
+  regiao_planejamento: Tocantins
+- id: igarape_miri
+  name: Igarapé-Miri
+  zone: z_baixo_tocantins
+  municipality: igarape_miri
+  type: city
+  latitude: -1.97533
+  longitude: -48.9575
+  aliases:
+  - Igarapé-Miri
+  - igarape-miri
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503309
+  regiao_planejamento: Tocantins
+- id: limoeiro_do_ajuru
+  name: Limoeiro do Ajuru
+  zone: z_baixo_tocantins
+  municipality: limoeiro_do_ajuru
+  type: city
+  latitude: -1.8985
+  longitude: -49.3903
+  aliases:
+  - Limoeiro do Ajuru
+  - limoeiro do ajuru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504000
+  regiao_planejamento: Tocantins
+- id: mocajuba
+  name: Mocajuba
+  zone: z_baixo_tocantins
+  municipality: mocajuba
+  type: city
+  latitude: -2.5831
+  longitude: -49.5042
+  aliases:
+  - Mocajuba
+  - mocajuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504604
+  regiao_planejamento: Tocantins
+- id: moju
+  name: Moju
+  zone: z_baixo_tocantins
+  municipality: moju
+  type: city
+  latitude: -1.88993
+  longitude: -48.7668
+  aliases:
+  - Moju
+  - moju
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504703
+  regiao_planejamento: Tocantins
+- id: tailandia
+  name: Tailândia
+  zone: z_baixo_tocantins
+  municipality: tailandia
+  type: city
+  latitude: -2.94584
+  longitude: -48.9489
+  aliases:
+  - Tailândia
+  - tailandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507953
+  regiao_planejamento: Tocantins
+- id: tucurui
+  name: Tucuruí
+  zone: z_lago_de_tucurui
+  municipality: tucurui
+  type: city
+  latitude: -3.7657
+  longitude: -49.6773
+  aliases:
+  - Tucuruí
+  - tucurui
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1508100
+  regiao_planejamento: Lago de Tucuruí
+- id: breu_branco
+  name: Breu Branco
+  zone: z_lago_de_tucurui
+  municipality: breu_branco
+  type: city
+  latitude: -3.77191
+  longitude: -49.5735
+  aliases:
+  - Breu Branco
+  - breu branco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501782
+  regiao_planejamento: Lago de Tucuruí
+- id: goianesia_do_para
+  name: Goianésia do Pará
+  zone: z_lago_de_tucurui
+  municipality: goianesia_do_para
+  type: city
+  latitude: -3.84338
+  longitude: -49.0974
+  aliases:
+  - Goianésia do Pará
+  - goianesia do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503093
+  regiao_planejamento: Lago de Tucuruí
+- id: itupiranga
+  name: Itupiranga
+  zone: z_lago_de_tucurui
+  municipality: itupiranga
+  type: city
+  latitude: -5.13272
+  longitude: -49.3358
+  aliases:
+  - Itupiranga
+  - itupiranga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503705
+  regiao_planejamento: Lago de Tucuruí
+- id: jacunda
+  name: Jacundá
+  zone: z_lago_de_tucurui
+  municipality: jacunda
+  type: city
+  latitude: -4.44617
+  longitude: -49.1153
+  aliases:
+  - Jacundá
+  - jacunda
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503804
+  regiao_planejamento: Lago de Tucuruí
+- id: nova_ipixuna
+  name: Nova Ipixuna
+  zone: z_lago_de_tucurui
+  municipality: nova_ipixuna
+  type: city
+  latitude: -4.91622
+  longitude: -49.0822
+  aliases:
+  - Nova Ipixuna
+  - nova ipixuna
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504976
+  regiao_planejamento: Lago de Tucuruí
+- id: novo_repartimento
+  name: Novo Repartimento
+  zone: z_lago_de_tucurui
+  municipality: novo_repartimento
+  type: city
+  latitude: -4.24749
+  longitude: -49.9499
+  aliases:
+  - Novo Repartimento
+  - novo repartimento
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505064
+  regiao_planejamento: Lago de Tucuruí
+- id: santarem
+  name: Santarém
+  zone: z_baixo_amazonas
+  municipality: santarem
+  type: city
+  latitude: -2.43849
+  longitude: -54.6996
+  aliases:
+  - Santarém
+  - santarem
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1506807
+  regiao_planejamento: Baixo Amazonas
+- id: alenquer
+  name: Alenquer
+  zone: z_baixo_amazonas
+  municipality: alenquer
+  type: city
+  latitude: -1.94623
+  longitude: -54.7384
+  aliases:
+  - Alenquer
+  - alenquer
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500404
+  regiao_planejamento: Baixo Amazonas
+- id: almeirim
+  name: Almeirim
+  zone: z_baixo_amazonas
+  municipality: almeirim
+  type: city
+  latitude: -1.52904
+  longitude: -52.5788
+  aliases:
+  - Almeirim
+  - almeirim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500503
+  regiao_planejamento: Baixo Amazonas
+- id: belterra
+  name: Belterra
+  zone: z_baixo_amazonas
+  municipality: belterra
+  type: city
+  latitude: -2.63609
+  longitude: -54.9374
+  aliases:
+  - Belterra
+  - belterra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501451
+  regiao_planejamento: Baixo Amazonas
+- id: curua
+  name: Curuá
+  zone: z_baixo_amazonas
+  municipality: curua
+  type: city
+  latitude: -1.88775
+  longitude: -55.1168
+  aliases:
+  - Curuá
+  - curua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502855
+  regiao_planejamento: Baixo Amazonas
+- id: faro
+  name: Faro
+  zone: z_baixo_amazonas
+  municipality: faro
+  type: city
+  latitude: -2.16805
+  longitude: -56.7405
+  aliases:
+  - Faro
+  - faro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503002
+  regiao_planejamento: Baixo Amazonas
+- id: juruti
+  name: Juruti
+  zone: z_baixo_amazonas
+  municipality: juruti
+  type: city
+  latitude: -2.16347
+  longitude: -56.0889
+  aliases:
+  - Juruti
+  - juruti
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503903
+  regiao_planejamento: Baixo Amazonas
+- id: mojui_dos_campos
+  name: Mojuí dos Campos
+  zone: z_baixo_amazonas
+  municipality: mojui_dos_campos
+  type: city
+  latitude: -2.6822
+  longitude: -54.6425
+  aliases:
+  - Mojuí dos Campos
+  - mojui dos campos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504752
+  regiao_planejamento: Baixo Amazonas
+- id: monte_alegre
+  name: Monte Alegre
+  zone: z_baixo_amazonas
+  municipality: monte_alegre
+  type: city
+  latitude: -1.99768
+  longitude: -54.0724
+  aliases:
+  - Monte Alegre
+  - monte alegre
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504802
+  regiao_planejamento: Baixo Amazonas
+- id: obidos
+  name: Óbidos
+  zone: z_baixo_amazonas
+  municipality: obidos
+  type: city
+  latitude: -1.90107
+  longitude: -55.5208
+  aliases:
+  - Óbidos
+  - obidos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505106
+  regiao_planejamento: Baixo Amazonas
+- id: oriximina
+  name: Oriximiná
+  zone: z_baixo_amazonas
+  municipality: oriximina
+  type: city
+  latitude: -1.75989
+  longitude: -55.8579
+  aliases:
+  - Oriximiná
+  - oriximina
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505304
+  regiao_planejamento: Baixo Amazonas
+- id: prainha
+  name: Prainha
+  zone: z_baixo_amazonas
+  municipality: prainha
+  type: city
+  latitude: -1.798
+  longitude: -53.4779
+  aliases:
+  - Prainha
+  - prainha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506005
+  regiao_planejamento: Baixo Amazonas
+- id: terra_santa
+  name: Terra Santa
+  zone: z_baixo_amazonas
+  municipality: terra_santa
+  type: city
+  latitude: -2.10443
+  longitude: -56.4877
+  aliases:
+  - Terra Santa
+  - terra santa
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507979
+  regiao_planejamento: Baixo Amazonas
+- id: itaituba
+  name: Itaituba
+  zone: z_tapajos
+  municipality: itaituba
+  type: city
+  latitude: -4.2667
+  longitude: -55.9926
+  aliases:
+  - Itaituba
+  - itaituba
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1503606
+  regiao_planejamento: Tapajós
+- id: aveiro
+  name: Aveiro
+  zone: z_tapajos
+  municipality: aveiro
+  type: city
+  latitude: -3.60841
+  longitude: -55.3199
+  aliases:
+  - Aveiro
+  - aveiro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501006
+  regiao_planejamento: Tapajós
+- id: jacareacanga
+  name: Jacareacanga
+  zone: z_tapajos
+  municipality: jacareacanga
+  type: city
+  latitude: -6.21469
+  longitude: -57.7544
+  aliases:
+  - Jacareacanga
+  - jacareacanga
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503754
+  regiao_planejamento: Tapajós
+- id: novo_progresso
+  name: Novo Progresso
+  zone: z_tapajos
+  municipality: novo_progresso
+  type: city
+  latitude: -7.14347
+  longitude: -55.3786
+  aliases:
+  - Novo Progresso
+  - novo progresso
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505031
+  regiao_planejamento: Tapajós
+- id: ruropolis
+  name: Rurópolis
+  zone: z_tapajos
+  municipality: ruropolis
+  type: city
+  latitude: -4.10028
+  longitude: -54.9092
+  aliases:
+  - Rurópolis
+  - ruropolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506195
+  regiao_planejamento: Tapajós
+- id: trairao
+  name: Trairão
+  zone: z_tapajos
+  municipality: trairao
+  type: city
+  latitude: -4.57347
+  longitude: -55.9429
+  aliases:
+  - Trairão
+  - trairao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508050
+  regiao_planejamento: Tapajós
+- id: altamira
+  name: Altamira
+  zone: z_xingu
+  municipality: altamira
+  type: city
+  latitude: -3.20407
+  longitude: -52.21
+  aliases:
+  - Altamira
+  - altamira
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1500602
+  regiao_planejamento: Xingu
+- id: anapu
+  name: Anapu
+  zone: z_xingu
+  municipality: anapu
+  type: city
+  latitude: -3.46985
+  longitude: -51.2003
+  aliases:
+  - Anapu
+  - anapu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500859
+  regiao_planejamento: Xingu
+- id: brasil_novo
+  name: Brasil Novo
+  zone: z_xingu
+  municipality: brasil_novo
+  type: city
+  latitude: -3.29792
+  longitude: -52.534
+  aliases:
+  - Brasil Novo
+  - brasil novo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501725
+  regiao_planejamento: Xingu
+- id: medicilandia
+  name: Medicilândia
+  zone: z_xingu
+  municipality: medicilandia
+  type: city
+  latitude: -3.44637
+  longitude: -52.8875
+  aliases:
+  - Medicilândia
+  - medicilandia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1504455
+  regiao_planejamento: Xingu
+- id: pacaja
+  name: Pacajá
+  zone: z_xingu
+  municipality: pacaja
+  type: city
+  latitude: -3.83542
+  longitude: -50.6399
+  aliases:
+  - Pacajá
+  - pacaja
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505486
+  regiao_planejamento: Xingu
+- id: placas
+  name: Placas
+  zone: z_xingu
+  municipality: placas
+  type: city
+  latitude: -3.86813
+  longitude: -54.2124
+  aliases:
+  - Placas
+  - placas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505650
+  regiao_planejamento: Xingu
+- id: porto_de_moz
+  name: Porto de Moz
+  zone: z_xingu
+  municipality: porto_de_moz
+  type: city
+  latitude: -1.74691
+  longitude: -52.2361
+  aliases:
+  - Porto de Moz
+  - porto de moz
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505908
+  regiao_planejamento: Xingu
+- id: senador_jose_porfirio
+  name: Senador José Porfírio
+  zone: z_xingu
+  municipality: senador_jose_porfirio
+  type: city
+  latitude: -4.31242
+  longitude: -51.5764
+  aliases:
+  - Senador José Porfírio
+  - senador jose porfirio
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507805
+  regiao_planejamento: Xingu
+- id: uruara
+  name: Uruará
+  zone: z_xingu
+  municipality: uruara
+  type: city
+  latitude: -3.71519
+  longitude: -53.7396
+  aliases:
+  - Uruará
+  - uruara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508159
+  regiao_planejamento: Xingu
+- id: vitoria_do_xingu
+  name: Vitória do Xingu
+  zone: z_xingu
+  municipality: vitoria_do_xingu
+  type: city
+  latitude: -2.87922
+  longitude: -52.0088
+  aliases:
+  - Vitória do Xingu
+  - vitoria do xingu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508357
+  regiao_planejamento: Xingu
+- id: maraba
+  name: Marabá
+  zone: z_carajas
+  municipality: maraba
+  type: city
+  latitude: -5.38075
+  longitude: -49.1327
+  aliases:
+  - Marabá
+  - maraba
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1504208
+  regiao_planejamento: Carajás
+- id: bom_jesus_do_tocantins
+  name: Bom Jesus do Tocantins
+  zone: z_carajas
+  municipality: bom_jesus_do_tocantins
+  type: city
+  latitude: -5.0424
+  longitude: -48.6047
+  aliases:
+  - Bom Jesus do Tocantins
+  - bom jesus do tocantins
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501576
+  regiao_planejamento: Carajás
+- id: brejo_grande_do_araguaia
+  name: Brejo Grande do Araguaia
+  zone: z_carajas
+  municipality: brejo_grande_do_araguaia
+  type: city
+  latitude: -5.69822
+  longitude: -48.4103
+  aliases:
+  - Brejo Grande do Araguaia
+  - brejo grande do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501758
+  regiao_planejamento: Carajás
+- id: canaa_dos_carajas
+  name: Canaã dos Carajás
+  zone: z_carajas
+  municipality: canaa_dos_carajas
+  type: city
+  latitude: -6.49659
+  longitude: -49.8776
+  aliases:
+  - Canaã dos Carajás
+  - canaa dos carajas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502152
+  regiao_planejamento: Carajás
+- id: curionopolis
+  name: Curionópolis
+  zone: z_carajas
+  municipality: curionopolis
+  type: city
+  latitude: -6.09965
+  longitude: -49.6068
+  aliases:
+  - Curionópolis
+  - curionopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502772
+  regiao_planejamento: Carajás
+- id: eldorado_do_carajas
+  name: Eldorado do Carajás
+  zone: z_carajas
+  municipality: eldorado_do_carajas
+  type: city
+  latitude: -6.10389
+  longitude: -49.3553
+  aliases:
+  - Eldorado do Carajás
+  - eldorado do carajas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502954
+  regiao_planejamento: Carajás
+- id: palestina_do_para
+  name: Palestina do Pará
+  zone: z_carajas
+  municipality: palestina_do_para
+  type: city
+  latitude: -5.74027
+  longitude: -48.3181
+  aliases:
+  - Palestina do Pará
+  - palestina do para
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505494
+  regiao_planejamento: Carajás
+- id: parauapebas
+  name: Parauapebas
+  zone: z_carajas
+  municipality: parauapebas
+  type: city
+  latitude: -6.06781
+  longitude: -49.9037
+  aliases:
+  - Parauapebas
+  - parauapebas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505536
+  regiao_planejamento: Carajás
+- id: picarra
+  name: Piçarra
+  zone: z_carajas
+  municipality: picarra
+  type: city
+  latitude: -6.43778
+  longitude: -48.8716
+  aliases:
+  - Piçarra
+  - picarra
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505635
+  regiao_planejamento: Carajás
+- id: sao_domingos_do_araguaia
+  name: São Domingos do Araguaia
+  zone: z_carajas
+  municipality: sao_domingos_do_araguaia
+  type: city
+  latitude: -5.53732
+  longitude: -48.7366
+  aliases:
+  - São Domingos do Araguaia
+  - sao domingos do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507151
+  regiao_planejamento: Carajás
+- id: sao_geraldo_do_araguaia
+  name: São Geraldo do Araguaia
+  zone: z_carajas
+  municipality: sao_geraldo_do_araguaia
+  type: city
+  latitude: -6.39471
+  longitude: -48.5592
+  aliases:
+  - São Geraldo do Araguaia
+  - sao geraldo do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507458
+  regiao_planejamento: Carajás
+- id: sao_joao_do_araguaia
+  name: São João do Araguaia
+  zone: z_carajas
+  municipality: sao_joao_do_araguaia
+  type: city
+  latitude: -5.36334
+  longitude: -48.7926
+  aliases:
+  - São João do Araguaia
+  - sao joao do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507508
+  regiao_planejamento: Carajás
+- id: redencao
+  name: Redenção
+  zone: z_araguaia
+  municipality: redencao
+  type: city
+  latitude: -8.02529
+  longitude: -50.0317
+  aliases:
+  - Redenção
+  - redencao
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 1506138
+  regiao_planejamento: Araguaia
+- id: agua_azul_do_norte
+  name: Água Azul do Norte
+  zone: z_araguaia
+  municipality: agua_azul_do_norte
+  type: city
+  latitude: -6.79053
+  longitude: -50.4791
+  aliases:
+  - Água Azul do Norte
+  - agua azul do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1500347
+  regiao_planejamento: Araguaia
+- id: bannach
+  name: Bannach
+  zone: z_araguaia
+  municipality: bannach
+  type: city
+  latitude: -7.34779
+  longitude: -50.3959
+  aliases:
+  - Bannach
+  - bannach
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1501253
+  regiao_planejamento: Araguaia
+- id: conceicao_do_araguaia
+  name: Conceição do Araguaia
+  zone: z_araguaia
+  municipality: conceicao_do_araguaia
+  type: city
+  latitude: -8.26136
+  longitude: -49.2689
+  aliases:
+  - Conceição do Araguaia
+  - conceicao do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502707
+  regiao_planejamento: Araguaia
+- id: cumaru_do_norte
+  name: Cumaru do Norte
+  zone: z_araguaia
+  municipality: cumaru_do_norte
+  type: city
+  latitude: -7.81097
+  longitude: -50.7698
+  aliases:
+  - Cumaru do Norte
+  - cumaru do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1502764
+  regiao_planejamento: Araguaia
+- id: floresta_do_araguaia
+  name: Floresta do Araguaia
+  zone: z_araguaia
+  municipality: floresta_do_araguaia
+  type: city
+  latitude: -7.55335
+  longitude: -49.7125
+  aliases:
+  - Floresta do Araguaia
+  - floresta do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1503044
+  regiao_planejamento: Araguaia
+- id: ourilandia_do_norte
+  name: Ourilândia do Norte
+  zone: z_araguaia
+  municipality: ourilandia_do_norte
+  type: city
+  latitude: -6.7529
+  longitude: -51.0858
+  aliases:
+  - Ourilândia do Norte
+  - ourilandia do norte
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505437
+  regiao_planejamento: Araguaia
+- id: pau_d_arco
+  name: Pau d'Arco
+  zone: z_araguaia
+  municipality: pau_d_arco
+  type: city
+  latitude: -7.83361
+  longitude: -50.0425
+  aliases:
+  - Pau d'Arco
+  - pau d'arco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1505551
+  regiao_planejamento: Araguaia
+- id: rio_maria
+  name: Rio Maria
+  zone: z_araguaia
+  municipality: rio_maria
+  type: city
+  latitude: -7.31236
+  longitude: -50.0379
+  aliases:
+  - Rio Maria
+  - rio maria
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506161
+  regiao_planejamento: Araguaia
+- id: santa_maria_das_barreiras
+  name: Santa Maria das Barreiras
+  zone: z_araguaia
+  municipality: santa_maria_das_barreiras
+  type: city
+  latitude: -8.85784
+  longitude: -49.7215
+  aliases:
+  - Santa Maria das Barreiras
+  - santa maria das barreiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506583
+  regiao_planejamento: Araguaia
+- id: santana_do_araguaia
+  name: Santana do Araguaia
+  zone: z_araguaia
+  municipality: santana_do_araguaia
+  type: city
+  latitude: -9.3281
+  longitude: -50.35
+  aliases:
+  - Santana do Araguaia
+  - santana do araguaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1506708
+  regiao_planejamento: Araguaia
+- id: sao_felix_do_xingu
+  name: São Félix do Xingu
+  zone: z_araguaia
+  municipality: sao_felix_do_xingu
+  type: city
+  latitude: -6.64254
+  longitude: -51.9904
+  aliases:
+  - São Félix do Xingu
+  - sao felix do xingu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507300
+  regiao_planejamento: Araguaia
+- id: sapucaia
+  name: Sapucaia
+  zone: z_araguaia
+  municipality: sapucaia
+  type: city
+  latitude: -6.94018
+  longitude: -49.6834
+  aliases:
+  - Sapucaia
+  - sapucaia
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1507755
+  regiao_planejamento: Araguaia
+- id: tucuma
+  name: Tucumã
+  zone: z_araguaia
+  municipality: tucuma
+  type: city
+  latitude: -6.74687
+  longitude: -51.1626
+  aliases:
+  - Tucumã
+  - tucuma
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508084
+  regiao_planejamento: Araguaia
+- id: xinguara
+  name: Xinguara
+  zone: z_araguaia
+  municipality: xinguara
+  type: city
+  latitude: -7.0983
+  longitude: -49.9437
+  aliases:
+  - Xinguara
+  - xinguara
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 1508407
+  regiao_planejamento: Araguaia
+points_of_interest: {}

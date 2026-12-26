@@ -1,0 +1,643 @@
+{
+ "uf": "PA",
+ "fonte_regionalizacao": "Decreto Estadual 1.066/2008 com a alteração do Decreto 2.129/2022 — https://bancodeleis.alepa.pa.gov.br/arquivos/lei2129_2022_12718.pdf",
+ "fonte_municipios": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/15/municipios",
+ "regioes": [
+  {
+   "nome": "Guajará",
+   "municipios": [
+    {
+     "nome": "Ananindeua",
+     "codigo_ibge": "1500800"
+    },
+    {
+     "nome": "Belém",
+     "codigo_ibge": "1501402"
+    },
+    {
+     "nome": "Benevides",
+     "codigo_ibge": "1501501"
+    },
+    {
+     "nome": "Marituba",
+     "codigo_ibge": "1504422"
+    },
+    {
+     "nome": "Santa Bárbara do Pará",
+     "codigo_ibge": "1506351"
+    }
+   ]
+  },
+  {
+   "nome": "Marajó",
+   "municipios": [
+    {
+     "nome": "Afuá",
+     "codigo_ibge": "1500305"
+    },
+    {
+     "nome": "Anajás",
+     "codigo_ibge": "1500701"
+    },
+    {
+     "nome": "Bagre",
+     "codigo_ibge": "1501105"
+    },
+    {
+     "nome": "Breves",
+     "codigo_ibge": "1501808"
+    },
+    {
+     "nome": "Cachoeira do Arari",
+     "codigo_ibge": "1502004"
+    },
+    {
+     "nome": "Chaves",
+     "codigo_ibge": "1502509"
+    },
+    {
+     "nome": "Curralinho",
+     "codigo_ibge": "1502806"
+    },
+    {
+     "nome": "Gurupá",
+     "codigo_ibge": "1503101"
+    },
+    {
+     "nome": "Melgaço",
+     "codigo_ibge": "1504505"
+    },
+    {
+     "nome": "Muaná",
+     "codigo_ibge": "1504901"
+    },
+    {
+     "nome": "Oeiras do Pará",
+     "codigo_ibge": "1505205"
+    },
+    {
+     "nome": "Ponta de Pedras",
+     "codigo_ibge": "1505700"
+    },
+    {
+     "nome": "Portel",
+     "codigo_ibge": "1505809"
+    },
+    {
+     "nome": "Salvaterra",
+     "codigo_ibge": "1506302"
+    },
+    {
+     "nome": "Santa Cruz do Arari",
+     "codigo_ibge": "1506401"
+    },
+    {
+     "nome": "Soure",
+     "codigo_ibge": "1507904"
+    },
+    {
+     "nome": "São Sebastião da Boa Vista",
+     "codigo_ibge": "1507706"
+    }
+   ]
+  },
+  {
+   "nome": "Guamá",
+   "municipios": [
+    {
+     "nome": "Castanhal",
+     "codigo_ibge": "1502400"
+    },
+    {
+     "nome": "Colares",
+     "codigo_ibge": "1502608"
+    },
+    {
+     "nome": "Curuçá",
+     "codigo_ibge": "1502905"
+    },
+    {
+     "nome": "Igarapé-Açu",
+     "codigo_ibge": "1503200"
+    },
+    {
+     "nome": "Inhangapi",
+     "codigo_ibge": "1503408"
+    },
+    {
+     "nome": "Magalhães Barata",
+     "codigo_ibge": "1504109"
+    },
+    {
+     "nome": "Maracanã",
+     "codigo_ibge": "1504307"
+    },
+    {
+     "nome": "Marapanim",
+     "codigo_ibge": "1504406"
+    },
+    {
+     "nome": "Santa Izabel do Pará",
+     "codigo_ibge": "1506500"
+    },
+    {
+     "nome": "Santa Maria do Pará",
+     "codigo_ibge": "1506609"
+    },
+    {
+     "nome": "Santo Antônio do Tauá",
+     "codigo_ibge": "1507003"
+    },
+    {
+     "nome": "São Caetano de Odivelas",
+     "codigo_ibge": "1507102"
+    },
+    {
+     "nome": "São Domingos do Capim",
+     "codigo_ibge": "1507201"
+    },
+    {
+     "nome": "São Francisco do Pará",
+     "codigo_ibge": "1507409"
+    },
+    {
+     "nome": "São João da Ponta",
+     "codigo_ibge": "1507466"
+    },
+    {
+     "nome": "São Miguel do Guamá",
+     "codigo_ibge": "1507607"
+    },
+    {
+     "nome": "Terra Alta",
+     "codigo_ibge": "1507961"
+    },
+    {
+     "nome": "Vigia",
+     "codigo_ibge": "1508209"
+    }
+   ]
+  },
+  {
+   "nome": "Rio Caeté",
+   "municipios": [
+    {
+     "nome": "Augusto Corrêa",
+     "codigo_ibge": "1500909"
+    },
+    {
+     "nome": "Bonito",
+     "codigo_ibge": "1501600"
+    },
+    {
+     "nome": "Bragança",
+     "codigo_ibge": "1501709"
+    },
+    {
+     "nome": "Cachoeira do Piriá",
+     "codigo_ibge": "1501956"
+    },
+    {
+     "nome": "Capanema",
+     "codigo_ibge": "1502202"
+    },
+    {
+     "nome": "Nova Timboteua",
+     "codigo_ibge": "1505007"
+    },
+    {
+     "nome": "Peixe-Boi",
+     "codigo_ibge": "1505601"
+    },
+    {
+     "nome": "Primavera",
+     "codigo_ibge": "1506104"
+    },
+    {
+     "nome": "Quatipuru",
+     "codigo_ibge": "1506112"
+    },
+    {
+     "nome": "Salinópolis",
+     "codigo_ibge": "1506203"
+    },
+    {
+     "nome": "Santa Luzia do Pará",
+     "codigo_ibge": "1506559"
+    },
+    {
+     "nome": "Santarém Novo",
+     "codigo_ibge": "1506906"
+    },
+    {
+     "nome": "São João de Pirabas",
+     "codigo_ibge": "1507474"
+    },
+    {
+     "nome": "Tracuateua",
+     "codigo_ibge": "1508035"
+    },
+    {
+     "nome": "Viseu",
+     "codigo_ibge": "1508308"
+    }
+   ]
+  },
+  {
+   "nome": "Rio Capim",
+   "municipios": [
+    {
+     "nome": "Abel Figueiredo",
+     "codigo_ibge": "1500131"
+    },
+    {
+     "nome": "Aurora do Pará",
+     "codigo_ibge": "1500958"
+    },
+    {
+     "nome": "Bujaru",
+     "codigo_ibge": "1501907"
+    },
+    {
+     "nome": "Capitão Poço",
+     "codigo_ibge": "1502301"
+    },
+    {
+     "nome": "Concórdia do Pará",
+     "codigo_ibge": "1502756"
+    },
+    {
+     "nome": "Dom Eliseu",
+     "codigo_ibge": "1502939"
+    },
+    {
+     "nome": "Garrafão do Norte",
+     "codigo_ibge": "1503077"
+    },
+    {
+     "nome": "Ipixuna do Pará",
+     "codigo_ibge": "1503457"
+    },
+    {
+     "nome": "Irituia",
+     "codigo_ibge": "1503507"
+    },
+    {
+     "nome": "Mãe do Rio",
+     "codigo_ibge": "1504059"
+    },
+    {
+     "nome": "Nova Esperança do Piriá",
+     "codigo_ibge": "1504950"
+    },
+    {
+     "nome": "Ourém",
+     "codigo_ibge": "1505403"
+    },
+    {
+     "nome": "Paragominas",
+     "codigo_ibge": "1505502"
+    },
+    {
+     "nome": "Rondon do Pará",
+     "codigo_ibge": "1506187"
+    },
+    {
+     "nome": "Tomé-Açu",
+     "codigo_ibge": "1508001"
+    },
+    {
+     "nome": "Ulianópolis",
+     "codigo_ibge": "1508126"
+    }
+   ]
+  },
+  {
+   "nome": "Tocantins",
+   "municipios": [
+    {
+     "nome": "Abaetetuba",
+     "codigo_ibge": "1500107"
+    },
+    {
+     "nome": "Acará",
+     "codigo_ibge": "1500206"
+    },
+    {
+     "nome": "Baião",
+     "codigo_ibge": "1501204"
+    },
+    {
+     "nome": "Barcarena",
+     "codigo_ibge": "1501303"
+    },
+    {
+     "nome": "Cametá",
+     "codigo_ibge": "1502103"
+    },
+    {
+     "nome": "Igarapé-Miri",
+     "codigo_ibge": "1503309"
+    },
+    {
+     "nome": "Limoeiro do Ajuru",
+     "codigo_ibge": "1504000"
+    },
+    {
+     "nome": "Mocajuba",
+     "codigo_ibge": "1504604"
+    },
+    {
+     "nome": "Moju",
+     "codigo_ibge": "1504703"
+    },
+    {
+     "nome": "Tailândia",
+     "codigo_ibge": "1507953"
+    }
+   ]
+  },
+  {
+   "nome": "Lago de Tucuruí",
+   "municipios": [
+    {
+     "nome": "Breu Branco",
+     "codigo_ibge": "1501782"
+    },
+    {
+     "nome": "Goianésia do Pará",
+     "codigo_ibge": "1503093"
+    },
+    {
+     "nome": "Itupiranga",
+     "codigo_ibge": "1503705"
+    },
+    {
+     "nome": "Jacundá",
+     "codigo_ibge": "1503804"
+    },
+    {
+     "nome": "Nova Ipixuna",
+     "codigo_ibge": "1504976"
+    },
+    {
+     "nome": "Novo Repartimento",
+     "codigo_ibge": "1505064"
+    },
+    {
+     "nome": "Tucuruí",
+     "codigo_ibge": "1508100"
+    }
+   ]
+  },
+  {
+   "nome": "Baixo Amazonas",
+   "municipios": [
+    {
+     "nome": "Alenquer",
+     "codigo_ibge": "1500404"
+    },
+    {
+     "nome": "Almeirim",
+     "codigo_ibge": "1500503"
+    },
+    {
+     "nome": "Belterra",
+     "codigo_ibge": "1501451"
+    },
+    {
+     "nome": "Curuá",
+     "codigo_ibge": "1502855"
+    },
+    {
+     "nome": "Faro",
+     "codigo_ibge": "1503002"
+    },
+    {
+     "nome": "Juruti",
+     "codigo_ibge": "1503903"
+    },
+    {
+     "nome": "Mojuí dos Campos",
+     "codigo_ibge": "1504752"
+    },
+    {
+     "nome": "Monte Alegre",
+     "codigo_ibge": "1504802"
+    },
+    {
+     "nome": "Oriximiná",
+     "codigo_ibge": "1505304"
+    },
+    {
+     "nome": "Prainha",
+     "codigo_ibge": "1506005"
+    },
+    {
+     "nome": "Santarém",
+     "codigo_ibge": "1506807"
+    },
+    {
+     "nome": "Terra Santa",
+     "codigo_ibge": "1507979"
+    },
+    {
+     "nome": "Óbidos",
+     "codigo_ibge": "1505106"
+    }
+   ]
+  },
+  {
+   "nome": "Tapajós",
+   "municipios": [
+    {
+     "nome": "Aveiro",
+     "codigo_ibge": "1501006"
+    },
+    {
+     "nome": "Itaituba",
+     "codigo_ibge": "1503606"
+    },
+    {
+     "nome": "Jacareacanga",
+     "codigo_ibge": "1503754"
+    },
+    {
+     "nome": "Novo Progresso",
+     "codigo_ibge": "1505031"
+    },
+    {
+     "nome": "Rurópolis",
+     "codigo_ibge": "1506195"
+    },
+    {
+     "nome": "Trairão",
+     "codigo_ibge": "1508050"
+    }
+   ]
+  },
+  {
+   "nome": "Xingu",
+   "municipios": [
+    {
+     "nome": "Altamira",
+     "codigo_ibge": "1500602"
+    },
+    {
+     "nome": "Anapu",
+     "codigo_ibge": "1500859"
+    },
+    {
+     "nome": "Brasil Novo",
+     "codigo_ibge": "1501725"
+    },
+    {
+     "nome": "Medicilândia",
+     "codigo_ibge": "1504455"
+    },
+    {
+     "nome": "Pacajá",
+     "codigo_ibge": "1505486"
+    },
+    {
+     "nome": "Placas",
+     "codigo_ibge": "1505650"
+    },
+    {
+     "nome": "Porto de Moz",
+     "codigo_ibge": "1505908"
+    },
+    {
+     "nome": "Senador José Porfírio",
+     "codigo_ibge": "1507805"
+    },
+    {
+     "nome": "Uruará",
+     "codigo_ibge": "1508159"
+    },
+    {
+     "nome": "Vitória do Xingu",
+     "codigo_ibge": "1508357"
+    }
+   ]
+  },
+  {
+   "nome": "Carajás",
+   "municipios": [
+    {
+     "nome": "Bom Jesus do Tocantins",
+     "codigo_ibge": "1501576"
+    },
+    {
+     "nome": "Brejo Grande do Araguaia",
+     "codigo_ibge": "1501758"
+    },
+    {
+     "nome": "Canaã dos Carajás",
+     "codigo_ibge": "1502152"
+    },
+    {
+     "nome": "Curionópolis",
+     "codigo_ibge": "1502772"
+    },
+    {
+     "nome": "Eldorado do Carajás",
+     "codigo_ibge": "1502954"
+    },
+    {
+     "nome": "Marabá",
+     "codigo_ibge": "1504208"
+    },
+    {
+     "nome": "Palestina do Pará",
+     "codigo_ibge": "1505494"
+    },
+    {
+     "nome": "Parauapebas",
+     "codigo_ibge": "1505536"
+    },
+    {
+     "nome": "Piçarra",
+     "codigo_ibge": "1505635"
+    },
+    {
+     "nome": "São Domingos do Araguaia",
+     "codigo_ibge": "1507151"
+    },
+    {
+     "nome": "São Geraldo do Araguaia",
+     "codigo_ibge": "1507458"
+    },
+    {
+     "nome": "São João do Araguaia",
+     "codigo_ibge": "1507508"
+    }
+   ]
+  },
+  {
+   "nome": "Araguaia",
+   "municipios": [
+    {
+     "nome": "Bannach",
+     "codigo_ibge": "1501253"
+    },
+    {
+     "nome": "Conceição do Araguaia",
+     "codigo_ibge": "1502707"
+    },
+    {
+     "nome": "Cumaru do Norte",
+     "codigo_ibge": "1502764"
+    },
+    {
+     "nome": "Floresta do Araguaia",
+     "codigo_ibge": "1503044"
+    },
+    {
+     "nome": "Ourilândia do Norte",
+     "codigo_ibge": "1505437"
+    },
+    {
+     "nome": "Pau d'Arco",
+     "codigo_ibge": "1505551"
+    },
+    {
+     "nome": "Redenção",
+     "codigo_ibge": "1506138"
+    },
+    {
+     "nome": "Rio Maria",
+     "codigo_ibge": "1506161"
+    },
+    {
+     "nome": "Santa Maria das Barreiras",
+     "codigo_ibge": "1506583"
+    },
+    {
+     "nome": "Santana do Araguaia",
+     "codigo_ibge": "1506708"
+    },
+    {
+     "nome": "Sapucaia",
+     "codigo_ibge": "1507755"
+    },
+    {
+     "nome": "São Félix do Xingu",
+     "codigo_ibge": "1507300"
+    },
+    {
+     "nome": "Tucumã",
+     "codigo_ibge": "1508084"
+    },
+    {
+     "nome": "Xinguara",
+     "codigo_ibge": "1508407"
+    },
+    {
+     "nome": "Água Azul do Norte",
+     "codigo_ibge": "1500347"
+    }
+   ]
+  }
+ ]
+}

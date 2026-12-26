@@ -1,0 +1,86 @@
+# Peculiaridades do tempo no Pará, por região. Uma por vídeo, no máximo.
+#
+# Cada frase só vai ao ar quando a ÉPOCA (meses) e os DADOS DO DIA combinam:
+#   regioes      onde procurar (rótulos do quadro); vazio = estado inteiro
+#   chuva_mm     volume mínimo do dia em alguma cidade da região
+#   seco         true = nenhuma cidade da região com 1 mm ou mais
+#   pico         [h1, h2] = a hora de maior chuva precisa cair nesse intervalo
+#   max_c        máxima mínima exigida em alguma cidade
+#   vento_kmh    vento médio (ou rajada) mínimo
+# {cidade} é a cidade da região que mais justifica a frase naquele dia.
+# As frases descrevem o costume da região: nunca anunciam maré, cheia ou
+# fumaça como fato do dia, porque o canal não coleta esses dados.
+frases:
+- id: tarde_belem
+  meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  regioes: [Grande Belém]
+  chuva_mm: 2
+  pico: [13, 18]
+  fala: "É a conhecida chuva da tarde de Belém: se puder, resolva a rua pela manhã."
+- id: mare_belem
+  meses: [12, 1, 2, 3, 4, 5]
+  regioes: [Grande Belém]
+  chuva_mm: 20
+  fala: "Na Grande Belém, chuva forte na hora da maré alta costuma alagar as ruas. Vale olhar a tábua de marés."
+- id: maraba_rios
+  meses: [12, 1, 2, 3, 4, 5]
+  regioes: [Carajás, Lago de Tucuruí]
+  chuva_mm: 15
+  fala: "Nesta época, quem mora perto do Tocantins e do Itacaiúnas deve acompanhar o nível dos rios."
+- id: transamazonica
+  meses: [12, 1, 2, 3, 4, 5]
+  regioes: [Xingu, Tapajós]
+  chuva_mm: 15
+  fala: "Com chuva em {cidade}, os trechos de terra das estradas da região podem ter atoleiro."
+- id: marajo_travessia
+  meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  regioes: [Marajó]
+  vento_kmh: 30
+  fala: "No Marajó, confirme a travessia de barco antes de sair, por causa do vento."
+- id: marajo_campos
+  meses: [1, 2, 3, 4, 5]
+  regioes: [Marajó]
+  chuva_mm: 15
+  fala: "No Marajó, é a época em que a chuva enche os campos e dificulta os caminhos."
+- id: tucurui_banzeiro
+  meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  regioes: [Lago de Tucuruí]
+  vento_kmh: 30
+  fala: "No Lago de Tucuruí, vento assim levanta banzeiro: atenção, barqueiros."
+- id: cheia_baixo_amazonas
+  meses: [3, 4, 5, 6]
+  regioes: [Baixo Amazonas]
+  chuva_mm: 10
+  fala: "No Baixo Amazonas, é a época de cheia. Acompanhe o nível dos rios Amazonas e Tapajós."
+- id: caete_litoral
+  meses: [12, 1, 2, 3, 4, 5]
+  regioes: [Rio Caeté, Guamá]
+  chuva_mm: 20
+  fala: "No nordeste do Pará, esta é a época das chuvas mais volumosas, e {cidade} está entre as mais molhadas."
+- id: inverno_amazonico
+  meses: [12, 1, 2, 3, 4, 5]
+  regioes: []
+  chuva_mm: 5
+  fala: "É o inverno amazônico, a época mais chuvosa do ano em boa parte do Pará."
+- id: praias_julho
+  meses: [7]
+  regioes: [Rio Caeté, Guamá, Marajó]
+  seco: true
+  fala: "Tempo firme em {cidade}. Nas praias, atenção à maré, que sobe rápido."
+- id: araguaia_seca
+  meses: [6, 7, 8, 9]
+  regioes: [Araguaia, Carajás]
+  seco: true
+  max_c: 33
+  fala: "No sul do Pará, é a época da seca: não use fogo para limpar terreno."
+- id: oeste_seca
+  meses: [8, 9, 10, 11]
+  regioes: [Tapajós, Baixo Amazonas, Xingu]
+  seco: true
+  max_c: 34
+  fala: "No oeste do Pará, é a época de rio baixo e de queimadas: não use fogo no terreno."
+- id: verao_amazonico
+  meses: [6, 7, 8, 9, 10, 11]
+  regioes: []
+  max_c: 33
+  fala: "É o verão amazônico: menos chuva, mais calor e pancadas rápidas."

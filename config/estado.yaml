@@ -1,0 +1,529 @@
+versao: 1
+uf: PA
+nome: Pará
+curto: Pará
+artigo: o
+regiao_id: estado_pa
+marca: PREVISÃO PARÁ
+marca_falada: Previsão Pará
+handle: previsaopara
+slogan: O tempo no Pará, do Marajó ao Araguaia.
+repo: pabloramoa-dev/previsao-pa
+fuso_utc: -3
+timezone: America/Belem
+recorte:
+  lat_min: -9.95
+  lat_max: 2.7
+  lon_min: -59.0
+  lon_max: -45.9
+litoral: true
+cenario: litoral
+ticker: PARÁ
+titulos:
+  antes_de_sair: PARÁ ANTES DE SAIR
+  amanha_no_estado: AMANHÃ NO PARÁ
+apresentadores:
+  bira:
+    cargo: TEMPO NO PARÁ
+  bia:
+    cargo: O TEMPO DE AMANHÃ · PA
+hashtags:
+  padrao: ''
+  antes_de_sair: ''
+  chove_onde: ''
+  fim_de_semana: ''
+  vai_dar_praia: ''
+  vai_ao_jogo: ''
+  amanha_no_estado: ''
+legenda:
+  abrangencia: no Pará
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Grande Belém
+  ids:
+  - belem
+  - ananindeua
+  - benevides
+  - marituba
+  - santa_barbara_do_para
+  zonas:
+  - z_grande_belem
+- rotulo: Marajó
+  ids:
+  - breves
+  - afua
+  - anajas
+  - bagre
+  - cachoeira_do_arari
+  - chaves
+  - curralinho
+  - gurupa
+  - melgaco
+  - muana
+  - oeiras_do_para
+  - ponta_de_pedras
+  - portel
+  - salvaterra
+  - santa_cruz_do_arari
+  - sao_sebastiao_da_boa_vista
+  - soure
+  zonas:
+  - z_marajo
+- rotulo: Guamá
+  ids:
+  - castanhal
+  - colares
+  - curuca
+  - igarape_acu
+  - inhangapi
+  - magalhaes_barata
+  - maracana
+  - marapanim
+  - santa_izabel_do_para
+  - santa_maria_do_para
+  - santo_antonio_do_taua
+  - sao_caetano_de_odivelas
+  - sao_domingos_do_capim
+  - sao_francisco_do_para
+  - sao_joao_da_ponta
+  - sao_miguel_do_guama
+  - terra_alta
+  - vigia
+  zonas:
+  - z_guama
+- rotulo: Rio Caeté
+  ids:
+  - braganca
+  - augusto_correa
+  - bonito
+  - cachoeira_do_piria
+  - capanema
+  - nova_timboteua
+  - peixe_boi
+  - primavera
+  - quatipuru
+  - salinopolis
+  - santa_luzia_do_para
+  - santarem_novo
+  - sao_joao_de_pirabas
+  - tracuateua
+  - viseu
+  zonas:
+  - z_rio_caete
+- rotulo: Rio Capim
+  ids:
+  - paragominas
+  - abel_figueiredo
+  - aurora_do_para
+  - bujaru
+  - capitao_poco
+  - concordia_do_para
+  - dom_eliseu
+  - garrafao_do_norte
+  - ipixuna_do_para
+  - irituia
+  - mae_do_rio
+  - nova_esperanca_do_piria
+  - ourem
+  - rondon_do_para
+  - tome_acu
+  - ulianopolis
+  zonas:
+  - z_rio_capim
+- rotulo: Baixo Tocantins
+  ids:
+  - abaetetuba
+  - acara
+  - baiao
+  - barcarena
+  - cameta
+  - igarape_miri
+  - limoeiro_do_ajuru
+  - mocajuba
+  - moju
+  - tailandia
+  zonas:
+  - z_baixo_tocantins
+- rotulo: Lago de Tucuruí
+  ids:
+  - tucurui
+  - breu_branco
+  - goianesia_do_para
+  - itupiranga
+  - jacunda
+  - nova_ipixuna
+  - novo_repartimento
+  zonas:
+  - z_lago_de_tucurui
+- rotulo: Baixo Amazonas
+  ids:
+  - santarem
+  - alenquer
+  - almeirim
+  - belterra
+  - curua
+  - faro
+  - juruti
+  - mojui_dos_campos
+  - monte_alegre
+  - obidos
+  - oriximina
+  - prainha
+  - terra_santa
+  zonas:
+  - z_baixo_amazonas
+- rotulo: Tapajós
+  ids:
+  - itaituba
+  - aveiro
+  - jacareacanga
+  - novo_progresso
+  - ruropolis
+  - trairao
+  zonas:
+  - z_tapajos
+- rotulo: Xingu
+  ids:
+  - altamira
+  - anapu
+  - brasil_novo
+  - medicilandia
+  - pacaja
+  - placas
+  - porto_de_moz
+  - senador_jose_porfirio
+  - uruara
+  - vitoria_do_xingu
+  zonas:
+  - z_xingu
+- rotulo: Carajás
+  ids:
+  - maraba
+  - bom_jesus_do_tocantins
+  - brejo_grande_do_araguaia
+  - canaa_dos_carajas
+  - curionopolis
+  - eldorado_do_carajas
+  - palestina_do_para
+  - parauapebas
+  - picarra
+  - sao_domingos_do_araguaia
+  - sao_geraldo_do_araguaia
+  - sao_joao_do_araguaia
+  zonas:
+  - z_carajas
+- rotulo: Araguaia
+  ids:
+  - redencao
+  - agua_azul_do_norte
+  - bannach
+  - conceicao_do_araguaia
+  - cumaru_do_norte
+  - floresta_do_araguaia
+  - ourilandia_do_norte
+  - pau_d_arco
+  - rio_maria
+  - santa_maria_das_barreiras
+  - santana_do_araguaia
+  - sao_felix_do_xingu
+  - sapucaia
+  - tucuma
+  - xinguara
+  zonas:
+  - z_araguaia
+falado: {}
+preposicoes:
+  na:
+  - Grande Belém
+  'no':
+  - Marajó
+  - Guamá
+  - Rio Caeté
+  - Rio Capim
+  - Baixo Tocantins
+  - Lago de Tucuruí
+  - Baixo Amazonas
+  - Tapajós
+  - Xingu
+  - Araguaia
+  nas: []
+  nos: []
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Grande Belém
+  regiao_oficial: Guajará
+  ids:
+  - belem
+  - ananindeua
+  - benevides
+  - marituba
+  - santa_barbara_do_para
+  atencao_editorial: Pancadas da tarde, raios e alagamento quando a chuva forte coincide
+    com a maré alta.
+- nome: Marajó
+  regiao_oficial: Marajó
+  ids:
+  - breves
+  - afua
+  - anajas
+  - bagre
+  - cachoeira_do_arari
+  - chaves
+  - curralinho
+  - gurupa
+  - melgaco
+  - muana
+  - oeiras_do_para
+  - ponta_de_pedras
+  - portel
+  - salvaterra
+  - santa_cruz_do_arari
+  - sao_sebastiao_da_boa_vista
+  - soure
+  atencao_editorial: Campos alagados no inverno amazônico, maré e vento na travessia
+    de barco.
+- nome: Guamá
+  regiao_oficial: Guamá
+  ids:
+  - castanhal
+  - colares
+  - curuca
+  - igarape_acu
+  - inhangapi
+  - magalhaes_barata
+  - maracana
+  - marapanim
+  - santa_izabel_do_para
+  - santa_maria_do_para
+  - santo_antonio_do_taua
+  - sao_caetano_de_odivelas
+  - sao_domingos_do_capim
+  - sao_francisco_do_para
+  - sao_joao_da_ponta
+  - sao_miguel_do_guama
+  - terra_alta
+  - vigia
+  atencao_editorial: Chuva frequente e raios; maré e vento nos municípios do Salgado.
+- nome: Rio Caeté
+  regiao_oficial: Rio Caeté
+  ids:
+  - braganca
+  - augusto_correa
+  - bonito
+  - cachoeira_do_piria
+  - capanema
+  - nova_timboteua
+  - peixe_boi
+  - primavera
+  - quatipuru
+  - salinopolis
+  - santa_luzia_do_para
+  - santarem_novo
+  - sao_joao_de_pirabas
+  - tracuateua
+  - viseu
+  atencao_editorial: Chuva volumosa no litoral atlântico, maré de grande amplitude
+    e vento nas praias.
+- nome: Rio Capim
+  regiao_oficial: Rio Capim
+  ids:
+  - paragominas
+  - abel_figueiredo
+  - aurora_do_para
+  - bujaru
+  - capitao_poco
+  - concordia_do_para
+  - dom_eliseu
+  - garrafao_do_norte
+  - ipixuna_do_para
+  - irituia
+  - mae_do_rio
+  - nova_esperanca_do_piria
+  - ourem
+  - rondon_do_para
+  - tome_acu
+  - ulianopolis
+  atencao_editorial: Pancadas com raios; cheia dos rios Capim e Guamá na época chuvosa.
+- nome: Baixo Tocantins
+  regiao_oficial: Tocantins
+  ids:
+  - abaetetuba
+  - acara
+  - baiao
+  - barcarena
+  - cameta
+  - igarape_miri
+  - limoeiro_do_ajuru
+  - mocajuba
+  - moju
+  - tailandia
+  atencao_editorial: Chuva da tarde, maré e cheia nos rios do Baixo Tocantins; travessia
+    de barco.
+- nome: Lago de Tucuruí
+  regiao_oficial: Lago de Tucuruí
+  ids:
+  - tucurui
+  - breu_branco
+  - goianesia_do_para
+  - itupiranga
+  - jacunda
+  - nova_ipixuna
+  - novo_repartimento
+  atencao_editorial: Vento e banzeiro no lago; pancadas com raios.
+- nome: Baixo Amazonas
+  regiao_oficial: Baixo Amazonas
+  ids:
+  - santarem
+  - alenquer
+  - almeirim
+  - belterra
+  - curua
+  - faro
+  - juruti
+  - mojui_dos_campos
+  - monte_alegre
+  - obidos
+  - oriximina
+  - prainha
+  - terra_santa
+  atencao_editorial: Cheia do Amazonas e do Tapajós no primeiro semestre; vazante,
+    calor e fumaça no segundo.
+- nome: Tapajós
+  regiao_oficial: Tapajós
+  ids:
+  - itaituba
+  - aveiro
+  - jacareacanga
+  - novo_progresso
+  - ruropolis
+  - trairao
+  atencao_editorial: Atoleiro nas rodovias na época chuvosa; calor, seca e fumaça
+    de julho a novembro.
+- nome: Xingu
+  regiao_oficial: Xingu
+  ids:
+  - altamira
+  - anapu
+  - brasil_novo
+  - medicilandia
+  - pacaja
+  - placas
+  - porto_de_moz
+  - senador_jose_porfirio
+  - uruara
+  - vitoria_do_xingu
+  atencao_editorial: Atoleiro na Transamazônica na época chuvosa; calor e fumaça na
+    seca.
+- nome: Carajás
+  regiao_oficial: Carajás
+  ids:
+  - maraba
+  - bom_jesus_do_tocantins
+  - brejo_grande_do_araguaia
+  - canaa_dos_carajas
+  - curionopolis
+  - eldorado_do_carajas
+  - palestina_do_para
+  - parauapebas
+  - picarra
+  - sao_domingos_do_araguaia
+  - sao_geraldo_do_araguaia
+  - sao_joao_do_araguaia
+  atencao_editorial: Cheia dos rios Tocantins e Itacaiúnas em Marabá na época chuvosa;
+    seca de junho a setembro.
+- nome: Araguaia
+  regiao_oficial: Araguaia
+  ids:
+  - redencao
+  - agua_azul_do_norte
+  - bannach
+  - conceicao_do_araguaia
+  - cumaru_do_norte
+  - floresta_do_araguaia
+  - ourilandia_do_norte
+  - pau_d_arco
+  - rio_maria
+  - santa_maria_das_barreiras
+  - santana_do_araguaia
+  - sao_felix_do_xingu
+  - sapucaia
+  - tucuma
+  - xinguara
+  atencao_editorial: Estação seca marcada de maio a setembro, ar seco e queimadas;
+    temporais na volta da chuva.
+regioes_editoriais:
+- nome: Grande Belém
+  territorios:
+  - Grande Belém
+- nome: Marajó
+  territorios:
+  - Marajó
+- nome: Guamá
+  territorios:
+  - Guamá
+- nome: Rio Caeté
+  territorios:
+  - Rio Caeté
+- nome: Rio Capim
+  territorios:
+  - Rio Capim
+- nome: Baixo Tocantins
+  territorios:
+  - Baixo Tocantins
+- nome: Lago de Tucuruí
+  territorios:
+  - Lago de Tucuruí
+- nome: Baixo Amazonas
+  territorios:
+  - Baixo Amazonas
+- nome: Tapajós
+  territorios:
+  - Tapajós
+- nome: Xingu
+  territorios:
+  - Xingu
+- nome: Carajás
+  territorios:
+  - Carajás
+- nome: Araguaia
+  territorios:
+  - Araguaia
+quadro_por_turno:
+  manha:
+  - Grande Belém
+  - Marajó
+  - Guamá
+  - Rio Caeté
+  - Rio Capim
+  - Baixo Tocantins
+  - Lago de Tucuruí
+  noite:
+  - Grande Belém
+  - Baixo Amazonas
+  - Tapajós
+  - Xingu
+  - Carajás
+  - Araguaia
+rodizio_persistente: true
+destaques:
+  belem: 2
+  ananindeua: 4
+  santarem: 3
+  maraba: 3
+  parauapebas: 4
+  castanhal: 4
+  altamira: 3
+  itaituba: 3
+  braganca: 5
+  salinopolis: 5
+  tucurui: 4
+  paragominas: 5
+  abaetetuba: 4
+  cameta: 5
+  breves: 5
+  soure: 7
+  redencao: 4
+duracao_max_s: 120
