@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ['.github/workflows/piloto_previsao_atual.yml', 'src/previsao/editorial/peculiaridades.py']
 permissions:
-  contents: read
+  contents: write  # só para guardar o vídeo de teste no release 'piloto'
 jobs:
   piloto:
     runs-on: ubuntu-latest
@@ -105,6 +105,17 @@ jobs:
             cat output/work_*/roteiro.txt 2>/dev/null || echo '(sem roteiro)'
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
+
+      # Vídeo de teste num pré-release, para assistir sem baixar o zip. Não passa pela Meta.
+      - name: Guardar o vídeo para conferência
+        if: steps.pauta.outputs.seguir == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat output/work_*/roteiro.txt > output/ROTEIRO.txt || true
+          gh release view piloto >/dev/null 2>&1 || gh release create piloto --prerelease \
+            --title "Vídeo de teste (não publicado)" --notes "Piloto para conferência. Substituído a cada teste."
+          gh release upload piloto output/REEL.mp4 output/LEGENDA.txt output/ROTEIRO.txt --clobber
 
       - uses: actions/upload-artifact@v4
         if: steps.pauta.outputs.seguir == 'sim'
