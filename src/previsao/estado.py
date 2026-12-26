@@ -13,7 +13,7 @@ modo que a mesma bateria valida o motor em qualquer repositório.
 from __future__ import annotations
 
 import os
-from datetime import timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -209,6 +209,19 @@ def legenda(chave: str, padrao: str = '') -> str:
     return carregar()['legenda'].get(chave, padrao)
 
 
+def quadro_do_turno(turno: str | None = None, dia: date | None = None) -> list[str]:
+    """Rótulos do quadro. Com `quadro_alternado`, os grupos da manhã e da noite
+    trocam de lugar a cada dia; os dois juntos sempre cobrem o estado inteiro."""
+    from .rodizio import turno_atual
+    d = carregar()
+    turno = turno or turno_atual()
+    if d.get('quadro_alternado'):
+        dia = dia or datetime.now(fuso()).date()
+        if dia.toordinal() % 2:
+            turno = 'noite' if turno == 'manha' else 'manha'
+    return list(d['quadro_por_turno'][turno])
+
+
 def regioes(todas: bool = False) -> tuple[tuple[str, tuple[str, ...], tuple[str, ...]], ...]:
     """(rótulo na tela, ids preferidos em ordem, zonas aceitas como reserva).
 
@@ -221,8 +234,7 @@ def regioes(todas: bool = False) -> tuple[tuple[str, tuple[str, ...], tuple[str,
     por_turno = d.get('quadro_por_turno')
     if todas or not por_turno:
         return linhas
-    from .rodizio import turno_atual
-    pedidas = list(por_turno[turno_atual()])
+    pedidas = quadro_do_turno()
     por_rotulo = {r[0]: r for r in linhas}
     return tuple(por_rotulo[r] for r in pedidas)
 

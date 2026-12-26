@@ -115,7 +115,72 @@ def rio_grande_do_sul(*, morro, mar, uid, rng, pt, red):
             + f'<path class="{uid}-mar" d="M-60 1335 q30 -12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#ddf0f5" fill="none" stroke-width="5"/>'
             + f'<rect x="0" y="1410" width="1080" height="510" fill="#e8d9b7"/>')
 
-CENARIOS = {'rio': rio, 'litoral': litoral, 'interior': interior, 'parana': parana, 'rio_grande_do_sul': rio_grande_do_sul}
+def para(*, morro, mar, uid, rng, pt, red):
+    """Belém: Ver-o-Peso com as torres, baía do Guajará, ilha de mata, açaizeiros
+    e barcos regionais. Sem morros: a cidade é plana."""
+    azul, azul_esc, telha = "#7fb2cf", "#4f86a8", "#5d7f95"
+    # ilha de mata baixa no horizonte, do outro lado da baía
+    copas = "".join(f"Q{x + 22} {1150 - rng.randint(4, 26)} {x + 45} 1158 " for x in range(-20, 1100, 45))
+    ilha = f'<path d="M-20 1200 L-20 1158 {copas}L1110 1200 Z" fill="{morro}" stroke="{pt}" stroke-width="5"/>'
+
+    def acai(x, alt, esc=1.0):
+        folhas = "".join(
+            f'<path d="M0 {-alt} Q{dx * .55:.0f} {-alt - sobe} {dx} {-alt + cai} Q{dx * .5:.0f} {-alt - sobe * .35:.0f} 0 {-alt} Z" '
+            f'fill="{morro}" stroke="{pt}" stroke-width="4" stroke-linejoin="round"/>'
+            for dx, sobe, cai in ((-92, 46, 46), (92, 46, 46), (-74, 74, -8), (74, 74, -8), (-34, 92, -62), (34, 92, -62)))
+        return (f'<g transform="translate({x},1330) scale({esc})">'
+                f'<path d="M-6 0 Q-2 {-alt / 2:.0f} -4 {-alt} H5 Q8 {-alt / 2:.0f} 8 0 Z" fill="#a08a6c" stroke="{pt}" stroke-width="4"/>'
+                f'{folhas}<circle cx="-11" cy="{-alt + 20}" r="9" fill="#4b2a55" stroke="{pt}" stroke-width="3"/>'
+                f'<circle cx="11" cy="{-alt + 24}" r="9" fill="#4b2a55" stroke="{pt}" stroke-width="3"/></g>')
+
+    def barco(x, y, casco, faixa, esc=1.0):
+        return (f'<g transform="translate({x},{y}) scale({esc})">'
+                f'<rect x="-62" y="-58" width="112" height="44" fill="#f7f3ea" stroke="{pt}" stroke-width="5"/>'
+                + "".join(f'<rect x="{k}" y="-46" width="18" height="18" fill="{azul_esc}" stroke="{pt}" stroke-width="3"/>' for k in (-50, -20, 10))
+                + f'<rect x="-74" y="-70" width="136" height="14" rx="5" fill="{faixa}" stroke="{pt}" stroke-width="5"/>'
+                f'<path d="M-98 -16 H92 L112 -34 L84 26 H-78 Z" fill="{casco}" stroke="{pt}" stroke-width="5" stroke-linejoin="round"/>'
+                f'<path d="M-90 0 H96" stroke="#f7f3ea" stroke-width="6"/></g>')
+
+    def torre(cx, topo, larg, base=1330):
+        m = larg / 2
+        ponta = topo - larg * 1.25
+        escamas = "".join(f'<path d="M{cx - m * f:.0f} {topo - larg * 1.25 * (1 - f):.0f} H{cx + m * f:.0f}" stroke="{pt}" stroke-width="3" opacity="0.45"/>'
+                          for f in (.35, .6, .82))
+        return (f'<rect x="{cx - m:.0f}" y="{topo}" width="{larg}" height="{base - topo}" fill="{azul}" stroke="{pt}" stroke-width="5"/>'
+                f'<path d="M{cx - 13} {base} V{topo + 74} a13 15 0 0 1 26 0 V{base} Z" fill="{azul_esc}" stroke="{pt}" stroke-width="4"/>'
+                f'<circle cx="{cx}" cy="{topo + 32}" r="11" fill="#f7f3ea" stroke="{pt}" stroke-width="4"/>'
+                f'<path d="M{cx - m - 9:.0f} {topo} L{cx} {ponta:.0f} L{cx + m + 9:.0f} {topo} Z" fill="{telha}" stroke="{pt}" stroke-width="5" stroke-linejoin="round"/>{escamas}'
+                f'<path d="M{cx} {ponta:.0f} V{ponta - 26:.0f}" stroke="{pt}" stroke-width="5" stroke-linecap="round"/>')
+
+    arcos = "".join(f'<path d="M{x} 1330 V1262 a19 21 0 0 1 38 0 V1330 Z" fill="{azul_esc}" stroke="{pt}" stroke-width="4"/>'
+                    for x in range(588, 880, 58))
+    mercado = (f'<path d="M552 1206 L612 1142 H868 L928 1206 Z" fill="{telha}" stroke="{pt}" stroke-width="5" stroke-linejoin="round"/>'
+               f'<path d="M640 1142 L668 1108 H812 L840 1142 Z" fill="{azul}" stroke="{pt}" stroke-width="5" stroke-linejoin="round"/>'
+               f'<rect x="560" y="1206" width="360" height="124" fill="{azul}" stroke="{pt}" stroke-width="5"/>'
+               f'<path d="M560 1226 H920" stroke="#f7f3ea" stroke-width="7"/>{arcos}'
+               f'{torre(546, 1150, 72)}{torre(934, 1150, 72)}')
+    # barracas da feira na beira do cais
+    toldos = "".join(
+        f'<g transform="translate({x},1420)"><path d="M-46 0 V72 M46 0 V72" stroke="{pt}" stroke-width="6"/>'
+        f'<path d="M-62 4 L-42 -36 H42 L62 4 Z" fill="{cor}" stroke="{pt}" stroke-width="5" stroke-linejoin="round"/>'
+        f'<rect x="-52" y="42" width="104" height="32" fill="#a9794f" stroke="{pt}" stroke-width="5"/>'
+        + "".join(f'<circle cx="{k}" cy="36" r="11" fill="{f}" stroke="{pt}" stroke-width="3"/>' for k, f in ((-34, "#4b2a55"), (-12, "#e8a93a"), (10, "#4b2a55"), (32, "#5f9a4c")))
+        + '</g>' for x, cor in ((640, "#f7f3ea"), (800, "#ffd34e"), (960, "#f7f3ea")))
+    pedras = "".join(f'<path d="M{x} {y} h{w}" stroke="{pt}" stroke-width="5" opacity="0.18" stroke-linecap="round"/>'
+                     for x, y, w in ((60, 1370, 120), (420, 1362, 90), (250, 1440, 140), (520, 1470, 80), (90, 1500, 100), (700, 1512, 160)))
+    return f'''{ilha}
+ <rect x="0" y="1190" width="1080" height="140" fill="{mar}"/>
+ <path class="{uid}-mar" d="{_ONDAS_MAR.replace("1205", "1222")}" fill="none" stroke="#e8f6fb" stroke-width="5" opacity="0.7"/>
+ {barco(70, 1262, red, "#f7f3ea", .72)}{barco(440, 1282, "#2f8f83", "#ffd34e", .8)}
+ {acai(1032, 330)}{acai(1072, 250, .9)}{acai(30, 300)}
+ {mercado}
+ <rect x="0" y="1330" width="1080" height="590" fill="#e3d6bd"/>
+ <path d="M0 1332 H1080" stroke="{pt}" stroke-width="8"/>
+ {pedras}{toldos}'''
+
+
+CENARIOS = {'rio': rio, 'litoral': litoral, 'interior': interior, 'parana': parana, 'rio_grande_do_sul': rio_grande_do_sul,
+            'para': para}
 
 
 def desenhar(nome, **cores):

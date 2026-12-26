@@ -17,7 +17,7 @@ recorte:
   lon_min: -59.0
   lon_max: -45.9
 litoral: true
-cenario: litoral
+cenario: para
 ticker: PARÁ
 titulos:
   antes_de_sair: PARÁ ANTES DE SAIR
@@ -491,6 +491,9 @@ regioes_editoriais:
 - nome: Araguaia
   territorios:
   - Araguaia
+# true: os dois grupos trocam de turno a cada dia. Quem só vê o vídeo da manhã
+# (ou só o da noite) conhece as 12 regiões em dois dias, e cada dia tem todas.
+quadro_alternado: true
 quadro_por_turno:
   manha:
   - Grande Belém

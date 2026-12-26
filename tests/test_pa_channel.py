@@ -65,7 +65,7 @@ def test_rodizio_passa_por_todos_os_municipios(canal):
     for n in range(60):
         d=dt.date(2027,1,1)+dt.timedelta(days=n)
         for turno in ('manha','noite'):
-            quadro=[regioes[r] for r in config['quadro_por_turno'][turno]]
+            quadro=[regioes[r] for r in estado.quadro_do_turno(turno,d)]
             for mid in rodizio.escolher(quadro,d,turno,reg).values():
                 reg['municipios'][mid]={'ultima':d.isoformat()}
     assert len(reg['municipios'])==144
@@ -112,3 +112,24 @@ def test_seca_tem_e_fechado_so_na_voz(canal):
     b=[batida_regional(_bloco(f'2027-08-{d:02d}',redencao=('Redenção',dict(rain_mm=0,max_c=37))),False) for d in range(1,9)]
     alvo=[x for x in b if x['dados']['regional']=='araguaia_seca']
     assert alvo and all('sêca' in x['fala'] and 'da seca' in x['legenda'] for x in alvo)
+
+
+def test_quadro_alterna_as_regioes_de_um_dia_para_o_outro(canal):
+    estado=canal;todas={r[0] for r in estado.regioes(todas=True)}
+    assert len(todas)==12
+    for n in range(10):
+        d=dt.date(2026,12,30)+dt.timedelta(days=n);amanha=d+dt.timedelta(days=1)
+        manha,noite=(set(estado.quadro_do_turno(t,d)) for t in ('manha','noite'))
+        assert manha|noite==todas                                   # o dia tem todas
+        assert manha|set(estado.quadro_do_turno('manha',amanha))==todas   # só a manhã, em 2 dias
+        assert noite|set(estado.quadro_do_turno('noite',amanha))==todas   # só a noite, em 2 dias
+        assert manha&set(estado.quadro_do_turno('manha',amanha))=={'Grande Belém'}
+
+
+def test_cenario_do_para_em_todos_os_ceus(canal):
+    import sys, xml.dom.minidom as xml
+    sys.path.insert(0,'hyperframes')
+    import compor
+    assert canal.cenario()=='para'
+    for ceu in compor.CEUS:
+        xml.parseString(compor.paisagem(ceu,'qd').strip())
