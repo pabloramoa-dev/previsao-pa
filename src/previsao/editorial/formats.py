@@ -336,12 +336,12 @@ def antes_de_sair(snapshot, incerto):
         batidas.append(batida(
             f"Hoje a temperatura muda pela região: {vao:g} graus separam "
             f"{quente['name']} de {frio['name']}.",
-            'gancho', numero=f'{vao:g}°', sub='DE DIFERENÇA NA REGIÃO'))
+            'gancho', numero=f'{vao:g}°', sub='DE DIFERENÇA NO PARÁ'))
     else:
         batidas.append(batida(
             f"{estado.em(inicio=True)}, a máxima prevista chega a {quente['max_c']:g} graus {em_local(quente['name'])}.",
             'gancho', numero=f"{quente['max_c']:g}°", sub='MÁXIMA PREVISTA HOJE'))
-    resumo = batida_resumo(locs, 'HOJE NA REGIÃO')
+    resumo = batida_resumo(locs, 'HOJE NO PARÁ')
     if resumo:
         batidas.append(resumo)
     batidas.append(batida_chuva(locs))
@@ -389,7 +389,7 @@ def amanha_no_estado(snapshot, incerto):
             'gancho', numero=f"{quente['max_c']:g}°", sub='MÁXIMA PREVISTA AMANHÃ'))
     # Sem repetir "amanhã" em toda frase: a abertura já disse, e o selo e os
     # cartões mostram AMANHÃ na tela.
-    resumo = batida_resumo(locs, 'AMANHÃ NA REGIÃO')
+    resumo = batida_resumo(locs, 'AMANHÃ NO PARÁ')
     if resumo:
         batidas.append(resumo)
     batidas.append(batida_chuva(locs, amanha=True))
@@ -549,12 +549,12 @@ def _prepare(snapshot, format='antes_de_sair', reference=None, history=None, top
             if not isinstance(block, dict) or block.get('date') not in candidate['extra']['dates']:
                 continue
             dia = 'SÁBADO' if stamp(block['date']+'T12:00:00'+estado.offset_iso()).weekday()==5 else 'DOMINGO'
-            resumos.append(batida_resumo(block['locations'], f'{dia} NA REGIÃO', f'No {dia.lower()}',
+            resumos.append(batida_resumo(block['locations'], f'{dia} NO PARÁ', f'No {dia.lower()}',
                                          [b['fala'] for b in beats]))
         # Os dias vêm antes do aviso de que o cenário pode mudar.
         posicao = len(beats) - 2
     else:
-        resumos.append(batida_resumo(snapshot['forecast']['today']['locations'], 'HOJE NA REGIÃO',
+        resumos.append(batida_resumo(snapshot['forecast']['today']['locations'], 'HOJE NO PARÁ',
                                      ditas=[b['fala'] for b in beats]))
         posicao = len(beats) - 1
     for r in reversed(resumos):

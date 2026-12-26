@@ -488,7 +488,7 @@ def batidas_util(snapshot, amanha, cidades):
     fala = (f'Máxima de {hi} graus em toda a região.' if lo == hi else
             f'Máximas de {lo} a {hi} graus. Confira sua região no quadro.')
     b.append(batida(fala, 'resumo', cidades=cidades,
-                    titulo=('AMANHÃ' if amanha else 'HOJE') + ' NA REGIÃO'))
+                    titulo=('AMANHÃ' if amanha else 'HOJE') + ' NO PARÁ'))
 
     # 6) uma dica prática
     dicas = []

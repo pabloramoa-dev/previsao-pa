@@ -64,7 +64,7 @@ def test_roteiro_de_amanha_le_o_bloco_de_amanha(snapshot):
     assert beats[-1]['tipo'] == 'cta'
     resumo = [b for b in beats if b['tipo'] == 'resumo']
     assert len(resumo) == 1
-    assert resumo[0]['dados']['titulo'] == 'AMANHÃ NA REGIÃO'
+    assert resumo[0]['dados']['titulo'] == 'AMANHÃ NO PARÁ'
     assert [c['nome'] for c in resumo[0]['dados']['cidades']] == SEIS_DA_FIXTURE
     assert all(c['max'] == 40.0 for c in resumo[0]['dados']['cidades'])
     assert resumo[0]['fala'].startswith('Niterói, Centro, Zona Sul, Baixada, Campo Grande e Barra da Tijuca')

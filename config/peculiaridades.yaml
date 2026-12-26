@@ -16,7 +16,7 @@ frases:
   regioes: [Grande Belém]
   chuva_mm: 2
   pico: [13, 18]
-  fala: "É a conhecida chuva da tarde de Belém: se puder, resolva a rua pela manhã."
+  fala: "Em Belém, a previsão traz a conhecida chuva da tarde: se puder, resolva a rua pela manhã."
 - id: mare_belem
   meses: [12, 1, 2, 3, 4, 5]
   regioes: [Grande Belém]

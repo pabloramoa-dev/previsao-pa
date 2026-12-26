@@ -475,7 +475,7 @@ def cena_quadro(p, cena, bat):
     compacto = " qd-compacto" if len(cidades) > 6 else ""
     miolo = f'''{paisagem(p["ceu"], "qd")}
  <div class="qd-veu"></div>
- <div class="qd-topo{compacto}"><span class="qd-check">✓</span><span class="qd-titulo">{esc(res["dados"].get("titulo", "NA REGIÃO"))}</span></div>
+ <div class="qd-topo{compacto}"><span class="qd-check">✓</span><span class="qd-titulo">{esc(res["dados"].get("titulo", "NO PARÁ"))}</span></div>
  <div class="qd-painel{compacto}">
   <div class="qd-head"><span>AS {len(cidades)} REGIÕES</span><span class="qd-cols"><b>MÍN</b><b>MÁX</b><b class="qd-hcolchuva">CHUVA</b></span></div>
   {"".join(linhas)}
@@ -657,8 +657,8 @@ html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: {NAVY
 .qd-metrics b {{ color:white;font-weight:700; }}
 .qd-dicas {{ font-family:"BarlowCB",sans-serif;font-size:26px;color:{YEL};margin-top:12px;text-align:center;line-height:1.25; }}
 .qd-reg {{ color:{YEL};letter-spacing:1px; }}
-.qd-topo.qd-compacto {{ top: 212px; }}
-.qd-painel.qd-compacto {{ top: 296px; padding: 12px 24px 12px; }}
+.qd-topo.qd-compacto {{ top: 240px; }}
+.qd-painel.qd-compacto {{ top: 328px; padding: 12px 24px 12px; }}
 .qd-compacto .qd-head {{ font-size: 30px; margin-bottom: 4px; }}
 .qd-compacto .qd-cols {{ gap: 16px; font-size: 26px; }}
 .qd-compacto .qd-cols b {{ width: 74px; }}

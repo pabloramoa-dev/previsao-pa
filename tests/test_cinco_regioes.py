@@ -128,7 +128,7 @@ def test_fim_de_semana_mostra_as_cinco_em_cada_dia(snap_tier1, monkeypatch):
     monkeypatch.setattr(F, 'evaluate', lambda *a, **k: [candidato])
     beats = F.prepare(snap_tier1, 'fim_de_semana')['beats']
     resumos = [b for b in beats if b['tipo'] == 'resumo']
-    assert [r['dados']['titulo'] for r in resumos] == ['SÁBADO NA REGIÃO', 'DOMINGO NA REGIÃO']
+    assert [r['dados']['titulo'] for r in resumos] == ['SÁBADO NO PARÁ', 'DOMINGO NO PARÁ']
     assert all([c['nome'] for c in r['dados']['cidades']] == OBRIGATORIAS for r in resumos)
     assert beats[0]['tipo'] == 'nenhum'
     assert not any('nos pontos consultados' in b['fala'] for b in beats)
