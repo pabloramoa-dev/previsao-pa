@@ -1,4 +1,42 @@
 {
- "versao": 1,
- "municipios": {}
+ "atualizado_em": "2026-12-27T13:08:54-03:00",
+ "municipios": {
+  "altamira": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "belem": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "itaituba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "parauapebas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "redencao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "santarem": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-27",
+   "vezes": 1
+  }
+ },
+ "versao": 1
 }
