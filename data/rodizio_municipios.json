@@ -1,9 +1,15 @@
 {
- "atualizado_em": "2026-12-27T18:01:23-03:00",
+ "atualizado_em": "2026-12-28T06:01:01-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "abel_figueiredo": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-28",
    "vezes": 1
   },
@@ -25,9 +31,27 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "benevides": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "braganca": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
   "breves": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "cameta": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-28",
    "vezes": 1
   },
@@ -41,6 +65,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "novo_repartimento": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "paragominas": {
@@ -71,6 +101,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "sao_miguel_do_guama": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "soure": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-28",
    "vezes": 1
   },
   "tucurui": {
