@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T06:01:01-03:00",
+ "atualizado_em": "2026-12-28T18:02:06-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -43,6 +43,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "brasil_novo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "breves": {
    "origem": "reel",
    "turno": "noite",
@@ -61,10 +67,28 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "floresta_do_araguaia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "itaituba": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "juruti": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "maraba": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "novo_repartimento": {
@@ -91,10 +115,22 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "ruropolis": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "salinopolis": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "santa_barbara_do_para": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "santarem": {
