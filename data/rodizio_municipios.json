@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:02:06-03:00",
+ "atualizado_em": "2026-12-29T06:00:50-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -28,8 +28,8 @@
   "belem": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "benevides": {
    "origem": "reel",
@@ -79,6 +79,12 @@
    "ultima": "2026-12-27",
    "vezes": 1
   },
+  "jacareacanga": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "juruti": {
    "origem": "reel",
    "turno": "noite",
@@ -97,6 +103,18 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "oriximina": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "ourilandia_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
   "paragominas": {
    "origem": "reel",
    "turno": "noite",
@@ -107,6 +125,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "picarra": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "porto_de_moz": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-29",
    "vezes": 1
   },
   "redencao": {
