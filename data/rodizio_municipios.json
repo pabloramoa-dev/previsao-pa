@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:02:37-03:00",
+ "atualizado_em": "2026-12-30T06:00:49-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -21,9 +21,9 @@
   },
   "ananindeua": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "bagre": {
    "origem": "reel",
@@ -61,6 +61,12 @@
    "ultima": "2026-12-29",
    "vezes": 1
   },
+  "breu_branco": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "breves": {
    "origem": "reel",
    "turno": "noite",
@@ -85,10 +91,28 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "curralinho": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
   "floresta_do_araguaia": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "igarape_miri": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "irituia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "itaituba": {
@@ -124,6 +148,12 @@
   "marituba": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "nova_timboteua": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-30",
    "vezes": 1
   },
@@ -203,6 +233,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-27",
+   "vezes": 1
+  },
+  "sao_caetano_de_odivelas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-30",
    "vezes": 1
   },
   "sao_joao_da_ponta": {
