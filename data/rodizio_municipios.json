@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T06:00:49-03:00",
+ "atualizado_em": "2026-12-30T18:01:26-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -15,9 +15,9 @@
   },
   "altamira": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "ananindeua": {
    "origem": "reel",
@@ -45,9 +45,9 @@
   },
   "benevides": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "braganca": {
    "origem": "reel",
@@ -79,6 +79,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "canaa_dos_carajas": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "capitao_poco": {
    "origem": "reel",
    "turno": "noite",
@@ -89,6 +95,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "cumaru_do_norte": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-31",
    "vezes": 1
   },
   "curralinho": {
@@ -117,9 +129,9 @@
   },
   "itaituba": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "itupiranga": {
    "origem": "reel",
@@ -231,9 +243,9 @@
   },
   "santarem": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "sao_caetano_de_odivelas": {
    "origem": "reel",
