@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T06:01:00-03:00",
+ "atualizado_em": "2026-12-31T18:01:11-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -30,6 +30,12 @@
    "turno": "manha",
    "ultima": "2026-12-30",
    "vezes": 2
+  },
+  "augusto_correa": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
   },
   "aveiro": {
    "origem": "reel",
@@ -125,6 +131,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "goianesia_do_para": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "igarape_miri": {
@@ -247,10 +259,22 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "salvaterra": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "santa_barbara_do_para": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-29",
+   "ultima": "2027-01-01",
+   "vezes": 2
+  },
+  "santa_izabel_do_para": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "santarem": {
@@ -283,10 +307,22 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "tailandia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "tucurui": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "ulianopolis": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "vitoria_do_xingu": {
