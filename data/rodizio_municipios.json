@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T18:01:26-03:00",
+ "atualizado_em": "2026-12-31T06:01:00-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -13,6 +13,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "alenquer": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
+  },
   "altamira": {
    "origem": "reel",
    "turno": "noite",
@@ -24,6 +30,12 @@
    "turno": "manha",
    "ultima": "2026-12-30",
    "vezes": 2
+  },
+  "aveiro": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 1
   },
   "bagre": {
    "origem": "reel",
@@ -40,8 +52,8 @@
   "belem": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-29",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "benevides": {
    "origem": "reel",
@@ -196,8 +208,8 @@
   "parauapebas": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "peixe_boi": {
    "origem": "reel",
@@ -220,8 +232,8 @@
   "redencao": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "ruropolis": {
    "origem": "reel",
@@ -275,6 +287,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "vitoria_do_xingu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-31",
    "vezes": 1
   }
  },
