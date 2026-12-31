@@ -16,17 +16,17 @@ frases:
   regioes: [Grande Belém]
   chuva_mm: 2
   pico: [13, 18]
-  fala: "Em Belém, a previsão traz a conhecida chuva da tarde: se puder, resolva a rua pela manhã."
+  fala: "Na Grande Belém, a previsão indica chuva à tarde."
 - id: mare_belem
   meses: [12, 1, 2, 3, 4, 5]
   regioes: [Grande Belém]
   chuva_mm: 20
-  fala: "Na Grande Belém, chuva forte na hora da maré alta costuma alagar as ruas. Vale olhar a tábua de marés."
+  fala: "Na Grande Belém, chuva forte na hora da maré alta costuma alagar as ruas."
 - id: maraba_rios
   meses: [12, 1, 2, 3, 4, 5]
   regioes: [Carajás, Lago de Tucuruí]
   chuva_mm: 15
-  fala: "Nesta época, quem mora perto do Tocantins e do Itacaiúnas deve acompanhar o nível dos rios."
+  fala: "A previsão indica chuva na região dos rios Tocantins e Itacaiúnas."
 - id: transamazonica
   meses: [12, 1, 2, 3, 4, 5]
   regioes: [Xingu, Tapajós]
@@ -36,7 +36,7 @@ frases:
   meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   regioes: [Marajó]
   vento_kmh: 30
-  fala: "No Marajó, confirme a travessia de barco antes de sair, por causa do vento."
+  fala: "No Marajó, a previsão indica vento forte."
 - id: marajo_campos
   meses: [1, 2, 3, 4, 5]
   regioes: [Marajó]
@@ -46,12 +46,12 @@ frases:
   meses: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
   regioes: [Lago de Tucuruí]
   vento_kmh: 30
-  fala: "No Lago de Tucuruí, vento assim levanta banzeiro: atenção, barqueiros."
+  fala: "No Lago de Tucuruí, vento forte pode levantar banzeiro."
 - id: cheia_baixo_amazonas
   meses: [3, 4, 5, 6]
   regioes: [Baixo Amazonas]
   chuva_mm: 10
-  fala: "No Baixo Amazonas, é a época de cheia. Acompanhe o nível dos rios Amazonas e Tapajós."
+  fala: "No Baixo Amazonas, é a época de cheia dos rios Amazonas e Tapajós."
 - id: caete_litoral
   meses: [12, 1, 2, 3, 4, 5]
   regioes: [Rio Caeté, Guamá]
@@ -66,19 +66,19 @@ frases:
   meses: [7]
   regioes: [Rio Caeté, Guamá, Marajó]
   seco: true
-  fala: "Tempo firme em {cidade}. Nas praias, atenção à maré, que sobe rápido."
+  fala: "Tempo firme em {cidade}."
 - id: araguaia_seca
   meses: [6, 7, 8, 9]
   regioes: [Araguaia, Carajás]
   seco: true
   max_c: 33
-  fala: "No sul do Pará, é a época da seca: não use fogo para limpar terreno."
+  fala: "No sul do Pará, é a época da seca."
 - id: oeste_seca
   meses: [8, 9, 10, 11]
   regioes: [Tapajós, Baixo Amazonas, Xingu]
   seco: true
   max_c: 34
-  fala: "No oeste do Pará, é a época de rio baixo e de queimadas: não use fogo no terreno."
+  fala: "No oeste do Pará, é a época de rio baixo e de queimadas."
 - id: verao_amazonico
   meses: [6, 7, 8, 9, 10, 11]
   regioes: []
