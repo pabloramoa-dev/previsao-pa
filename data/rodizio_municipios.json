@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T06:01:12-03:00",
+ "atualizado_em": "2027-01-01T18:01:12-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -178,14 +178,14 @@
   "maraba": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-29",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "marituba": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-30",
-   "vezes": 1
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "nova_esperanca_do_piria": {
    "origem": "reel",
@@ -205,6 +205,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "obidos": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "oriximina": {
    "origem": "reel",
    "turno": "manha",
@@ -215,6 +221,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-29",
+   "vezes": 1
+  },
+  "pacaja": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "paragominas": {
@@ -329,6 +341,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "trairao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
+  "tucuma": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "tucurui": {
