@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-31T18:01:11-03:00",
+ "atualizado_em": "2027-01-01T06:01:12-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "abel_figueiredo": {
    "origem": "reel",
@@ -28,8 +28,8 @@
   "ananindeua": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-30",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "augusto_correa": {
    "origem": "reel",
@@ -111,9 +111,9 @@
   },
   "castanhal": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "cumaru_do_norte": {
    "origem": "reel",
@@ -185,6 +185,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "nova_esperanca_do_piria": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
    "vezes": 1
   },
   "nova_timboteua": {
@@ -301,6 +307,12 @@
    "ultima": "2026-12-28",
    "vezes": 1
   },
+  "sao_sebastiao_da_boa_vista": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "soure": {
    "origem": "reel",
    "turno": "manha",
@@ -313,11 +325,17 @@
    "ultima": "2027-01-01",
    "vezes": 1
   },
+  "tracuateua": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 1
+  },
   "tucurui": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "ulianopolis": {
    "origem": "reel",
