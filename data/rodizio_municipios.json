@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T18:01:12-03:00",
+ "atualizado_em": "2027-01-02T06:01:11-03:00",
  "municipios": {
   "abaetetuba": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-28",
+   "vezes": 1
+  },
+  "agua_azul_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "alenquer": {
@@ -58,8 +64,8 @@
   "belem": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-31",
-   "vezes": 3
+   "ultima": "2027-01-02",
+   "vezes": 4
   },
   "benevides": {
    "origem": "reel",
@@ -187,6 +193,12 @@
    "ultima": "2027-01-02",
    "vezes": 2
   },
+  "mojui_dos_campos": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
   "nova_esperanca_do_piria": {
    "origem": "reel",
    "turno": "manha",
@@ -197,6 +209,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-30",
+   "vezes": 1
+  },
+  "novo_progresso": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "novo_repartimento": {
@@ -226,6 +244,12 @@
   "pacaja": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 1
+  },
+  "palestina_do_para": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2027-01-02",
    "vezes": 1
   },
@@ -365,6 +389,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2027-01-01",
+   "vezes": 1
+  },
+  "uruara": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2027-01-02",
    "vezes": 1
   },
   "vitoria_do_xingu": {
